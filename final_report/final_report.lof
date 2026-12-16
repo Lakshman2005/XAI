@@ -1,0 +1,26 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Three-Tier Integrated XAI Decision Support System Architecture}}{20}{figure.3.1}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Operational Workflow for Prediction and Explanation Generation}}{21}{figure.3.2}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Computational Graph of the KernelSHAP Derivative Process}}{23}{figure.3.3}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces System Use Case Diagram illustrating user-system interactions.}}{29}{figure.3.4}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces System Class Diagram showing model inheritance and associations.}}{29}{figure.3.5}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces UML Sequence Diagram for a Prediction-Explanation Cycle.}}{30}{figure.3.6}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces UML Activity Diagram of the system operational workflow.}}{31}{figure.3.7}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces System Component Diagram showing architectural modularity.}}{32}{figure.3.8}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces UML Deployment Diagram showing execution environments.}}{32}{figure.3.9}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces UML State Machine Diagram for a prediction request.}}{33}{figure.3.10}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces UML Package Diagram showing logical module dependencies.}}{33}{figure.3.11}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces UI Component Architecture for the XAI Decision Support Dashboard}}{38}{figure.4.1}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Visual Performance Benchmark Comparison for Multiple Classifiers}}{52}{figure.6.1}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Confusion Matrix for Phishing Class}}{53}{figure.6.2}%
+\contentsline {figure}{\numberline {6.3}{\ignorespaces ROC-AUC Curve Analysis}}{53}{figure.6.3}%
+\contentsline {figure}{\numberline {6.4}{\ignorespaces Visual Representation of Local SHAP Feature Attribution for a High-Risk Prediction}}{54}{figure.6.4}%
+\contentsline {figure}{\numberline {6.5}{\ignorespaces Visualization of the Accuracy-Interpretability Trade-off Pareto Frontier}}{56}{figure.6.5}%
+\contentsline {figure}{\numberline {6.6}{\ignorespaces High-Fidelity Dashboard Interface Mockup with Integrated XAI Diagnostics}}{57}{figure.6.6}%
+\contentsline {figure}{\numberline {6.7}{\ignorespaces Precision-Recall Trade-off Analysis Across Population Subgroups}}{59}{figure.6.7}%
+\addvspace {10\p@ }

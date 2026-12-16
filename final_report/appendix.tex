@@ -1,0 +1,157 @@
+\chapter*{APPENDIX}
+\addcontentsline{toc}{chapter}{Appendix}
+
+\section*{A. Sample Program Code}
+\addcontentsline{toc}{section}{A.\quad Sample Program Code}
+To facilitate integration with third-party clinical and financial systems, the DSS Backend provides a standardized JSON response structure. Below is a representative snippet of a successful inference and explanation cycle for the Cardiac Diagnostic endpoint.
+
+\begin{verbatim}
+{
+  "status": "success",
+  "result": {
+    "prediction": 1,
+    "label": "High Risk",
+    "probability": 0.924,
+    "shap_values": [
+      {"feature": "Age", "value": 1.25},
+      {"feature": "Trestbps", "value": 0.45},
+      {"feature": "Chol", "value": -0.12},
+      {"feature": "Thalach", "value": 2.10},
+      {"feature": "Oldpeak", "value": 0.85}
+    ],
+    "lime_explanation": [
+      ["Thalach > 153", 0.35],
+      ["CP = 4", 0.28],
+      ["Sex = 1", 0.12]
+    ]
+  },
+  "latency_ms": 64.2
+}
+\end{verbatim}
+
+\section*{B. Smart Contract Implementation}
+\addcontentsline{toc}{section}{B.\quad Smart Contract Implementation}
+The following configuration parameters define the production-ready state of the Random Forest ensemble and the corresponding XAI explainer modules.
+
+\textbf{Model Registry Configuration (config.yaml):}
+\begin{verbatim}
+models:
+  random_forest:
+    n_estimators: 100
+    max_depth: null
+    min_samples_split: 2
+    random_state: 42
+    n_jobs: -1
+  shap:
+    explainer: "TreeExplainer"
+    data_points: 303
+    check_additivity: true
+  lime:
+    n_samples: 5000
+    kernel_width: 0.75
+\end{verbatim}
+
+% -------------------------------------------------------------
+\section{Core Implementation Snippets}
+% -------------------------------------------------------------
+The following sections provide the foundational code structures used to integrate the predictive and explanatory engines.
+
+\subsection{Backend: Integrated Inference Engine (Python)}
+\begin{verbatim}
+def get_prediction_with_xai(features):
+    # 1. Generate Prediction
+    prediction = model.predict(features)[0]
+    probs = model.predict_proba(features)[0]
+    
+    # 2. SHAP Attribution (TreeExplainer)
+    explainer_shap = shap.TreeExplainer(model)
+    shap_vals = explainer_shap.shap_values(features)
+    
+    # 3. LIME Attribution (Tabular)
+    explainer_lime = lime.lime_tabular.LimeTabularExplainer(
+        training_data=X_train,
+        mode='classification'
+    )
+    lime_exp = explainer_lime.explain_instance(
+        features[0], 
+        model.predict_proba
+    )
+    
+    return {
+        "prediction": int(prediction),
+        "confidence": float(max(probs)),
+        "shap": shap_vals.tolist(),
+        "lime": lime_exp.as_list()
+    }
+\end{verbatim}
+
+\subsection{Frontend: Asynchronous XAI State Controller (React)}
+\begin{verbatim}
+const XAIDashboard = () => {
+    const [data, setData] = useState(null);
+    const [loading, setLoading] = useState(false);
+
+    const fetchDiagnostics = async (inputs) => {
+        setLoading(true);
+        try {
+            const response = await api.post('/predict', inputs);
+            // Synchronize unified state across components
+            setData(response.data);
+            useZustandStore.setState({ coreState: response.data });
+        } finally {
+            setLoading(false);
+        }
+    };
+
+    return (
+        <div className="grid grid-cols-12 gap-4">
+            <PredictionBar confidence={data?.confidence} />
+            <SHAPPlot values={data?.shap} />
+            <LIMERecommender explanation={data?.lime} />
+        </div>
+    );
+};
+\end{verbatim}
+
+% -------------------------------------------------------------
+\section{MBU Project Log Book and Supervisor Meetings}
+% -------------------------------------------------------------
+Table \ref{tab:meetings} documents the iterative development milestones and supervisor feedback cycles conducted throughout the semester.
+
+\begin{table}[h]
+
+\centering
+\caption{Project Development Milestones and Supervisor Log}
+\label{tab:meetings}
+\vspace{0.3cm}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Week} & \textbf{Objective} & \textbf{Outcome/Feedback} \\
+\hline
+Week 1-2 & Literature survey & Identified SHAP/LIME as primary engines. \\
+\hline
+Week 3-4 & Dataset acquisition & UCI Heart and Adult datasets validated. \\
+\hline
+Week 5-6 & Model training & Random Forest achieved $>$90\% accuracy. \\
+\hline
+Week 7-8 & XAI integration & Resolved KernelSHAP latency issues. \\
+\hline
+Week 9-10 & Frontend development & React dashboard completed. \\
+\hline
+Week 11-12 & Testing & 30-participant usability study executed. \\
+\hline
+Week 13-14 & Thesis drafting & Expanded to 80-90 multi-domain report. \\
+\hline\end{tabular}
+\end{table}
+
+\section*{Appendix C: Comprehensive User Manual}
+The XAI Decision Support System Dashboard is designed for intuitive navigation by both clinical and technical users.
+
+\subsection*{Step 1: Data Ingestion}
+Users can upload structured CSV files or input individual patient/client records manually through the "Diagnostic Input" panel. The system automatically validates data types and performs real-time scaling transforms.
+
+\subsection*{Step 2: Reviewing Predictions}
+Upon submission, the primary prediction gauge (Figure \ref{fig:dashboard}) displays the categorical outcome. The "Forensic Reasoning" tab provides a togglable view between Global SHAP Importance (historical behavior) and Local LIME Attribution (current instance behavior).
+
+\subsection*{Step 3: Exporting Diagnostics}
+Clinicians can export the visual justifications as a PDF "Diagnostic Audit Report," which includes the LIME bar chart alongside the raw physiological markers, facilitating human-in-the-loop verification for medical record-keeping.

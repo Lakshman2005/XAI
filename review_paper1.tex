@@ -1,0 +1,396 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, fit, backgrounds, shadows}
+
+\begin{document}
+
+\title{A BERT-Based Semantic Matching Framework for Robust Phishing URL Detection in Email Communications}
+
+\author{
+\IEEEauthorblockN{SivaKumar Depuru}
+\IEEEauthorblockA{Asst. Prof., Dept. of CSE\\
+Mohan Babu University\\
+Tirupati, AP, India\\
+siva.depur@gmail.com}
+\and
+\IEEEauthorblockN{Kolukari Hamsaveni}
+\IEEEauthorblockA{UG Scholar, Dept. of CSE\\
+Mohan Babu University\\
+Tirupati, AP, India\\
+hamsavenikolukari@gmail.com}
+\and
+\IEEEauthorblockN{Madinepalli Akhila}
+\IEEEauthorblockA{UG Scholar, Dept. of CSE\\
+Mohan Babu University\\
+Tirupati, AP, India\\
+akhilamadinepalli94@gmail.com}
+\and
+\IEEEauthorblockN{Kolli Durgaprasad}
+\IEEEauthorblockA{UG Scholar, Dept. of CSE\\
+Mohan Babu University\\
+Tirupati, AP, India\\
+kollidurga19@gmail.com}
+\and
+\IEEEauthorblockN{Lavuri Karthik}
+\IEEEauthorblockA{UG Scholar, Dept. of CSE\\
+Mohan Babu University\\
+Tirupati, AP, India\\
+lavurikarthik300@gmail.com}
+}
+
+\maketitle
+
+\begin{abstract}
+Phishing attacks have evolved into sophisticated semantic permutations, bypassing traditional rule-based and signature-centric filters. This research addresses the critical 'semantic gap' between deceptive email narratives and their malicious structural destinations by proposing a novel BERT-based Cross-Modal Alignment Framework. The architecture utilizes a dual-stream encoder: a pre-trained BERT-base transformer for deep bidirectional contextual interpretation of email bodies, and a character-level 1D-Convolutional Neural Network (CNN) for structural URL analysis. These disparate modalities are unified through a Cross-Modal Alignment Layer (CMAL) employing gated attention mechanisms to facilitate latent semantic convergence. Empirical evaluation on a multi-source dataset of 15,000 samples achieves 96.8\% accuracy and 0.98 ROC-AUC, significantly outperforming classical LSTM and Random Forest benchmarks. Furthermore, the integration of Explainable AI (XAI) modules provides forensic interpretability, establishing a robust and transparent defense mechanism for modern cybersecurity.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Phishing detection, semantic matching, BERT, transformer models, email security, URL classification, deep learning, zero-day attack detection, cybersecurity.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Phishing attacks, characterized by their deceptive nature, present a persistent threat to both individual users and large organizations. By manipulating human psychology and exploiting technical vulnerabilities, attackers gain unauthorized access to sensitive information such as financial credentials, personal identity data, and corporate secrets [1]. These attacks are typically delivered through various vectors, including email, SMS, and fraudulent websites, often employing sophisticated social engineering tactics to bypass standard security filters [2]. The insidious nature of phishing requires systems capable of identifying nuances of written language that are missed by traditional rule-based filters [3].
+
+Despite significant research advancements, current detection approaches face critical bottlenecks. Rule-based classifiers often exhibit restricted context-sensitivity, typically capturing either isolated URL patterns or plain text content without considering their inter-dependency. Furthermore, these systems demonstrate limited generalization when confronted with zero-day or polymorphic phishing URLs that mirror legitimate domains [6]. A major impediment to adoption is that a significant portion of deep learning-driven systems remain "black-boxes," offering minimal forensic insight into the logic behind a classification [7].
+
+To bridge these gaps, a model capable of executing deep semantic alignment between email body content and embedded URLs is imperative. Previous semantic models often treat URL features as independent lexical tokens, failing to capture the underlying mismatch between the atmospheric narrative of the text and the technical signature of the destination. To address this, we propose a BERT-based methodology centered on cross-modal fusion.
+
+The primary contributions of this work are three-fold:
+\begin{itemize}
+    \item \textbf{Cross-Modal Alignment Framework}: Development of a dual-branch architecture that jointly optimizes transformer-based semantic embeddings and character-level structural URL representations.
+    \item \textbf{Gated Fusion Mechanism}: Introduction of a Cross-Modal Alignment Layer (CMAL) that dynamically modulates the interaction between textual and structural features via learned attention coefficients.
+    \item \textbf{Forensic Interpretability}: Systematic integration of SHAP and LIME-based explanation modules to provide granular, human-readable insights into the decision-making process for forensic cybersecurity analysis.
+\end{itemize}
+
+\section{Literature Survey and Related Work}
+Phishing detection study has undergone numerous advancements over the last 20 years, coming a long way since blacklist-based approaches. The older methods were strongly based on manually constructed lexical features and heuristic rules, which were effective for known attacks.
+
+\subsection{Conventional Phishing Detection Methods}
+Early phishing detection was based on blacklists, rule-based heuristics, and lexical feature extraction of URLs. Blacklists were quick to look up but unable to capture previously newly emergent phishing sites [14]. Heuristic approaches employed handcrafted feature bases of URL length, dots, and suspicious tokens [15]. These methods worked in the short-run but were simply evaded by obfuscation practices such as domain mimicking. They lacked the scalable and adaptive capabilities required to respond to the changing tactics used by phishers [16].
+
+\subsection{Machine Learning and Classical NLP Models}
+The rigidity of systems of heuristics was defeated by applying machine learning classifiers utilizing URL-based and text-based features. Systems like PhishNet implemented XGBoost with an ensemble of features, demonstrating superior detection accuracy. Equally, bag-of-words and TF-IDF models have been applied to phishing email classification. Nevertheless, such solutions depended on superficial feature representations and could not capture deep semantic relations in email content [17].
+
+\subsection{Deep Learning Advancements}
+A vast step in phishing detection was found with the use of deep learning algorithms, such as CNNs and RNNs, for automated extraction of hierarchical representations [18]. CNN-based architectures aimed to learn spatial URL patterns, while RNNs (particularly LSTMs) were utilized for sequencing in email text. Such approaches led to better generalization but were not yet able to interpret the fuller contextual dependencies between body text and embedded URLs.
+
+\subsection{Transformer-based models and LLMs}
+The advent of transformer models, especially BERT, was a groundbreaking concept, allowing deep contextualization of textual characteristics. BERT-based models proved effective at picking up the semantic specificities of phishing text, outperforming previous deep learning models. Hybrid systems were also used to complement BERT embeddings with ML classifiers. However, issues persisted in terms of computational efficiency and adaptability [19]. The introduction of LLMs has steered cyberresearch into utilizing defense strategies like threat intelligence extraction [20].
+
+\begin{table}[htbp]
+\caption{Comparative Study of State-of-the-Art Phishing Detection Work}
+\centering
+\resizebox{\linewidth}{!}{
+\begin{tabular}{|l|l|l|l|}
+\hline
+\textbf{Study / Year} & \textbf{Approach} & \textbf{Dataset} & \textbf{Performance} \\
+\hline
+Ma et al. (2011) & ML (SVM, LR) & PhishTank, Alexa & $\sim$95\% accuracy \\
+Basnet et al. (2012) & ML (RF, DT) & UCI Phishing & $\sim$96\% \\
+Bahnsen et al. (2017) & RNN (LSTM) & PhishTank & $\sim$97\% \\
+Le et al. (2018) & CNN (URLNet) & PhishTank & $\sim$97\% \\
+Huang et al. (2020) & Hybrid (CNN+LSTM) & Custom & $\sim$98\% \\
+Zhang et al. (2022) & DistilBERT & OpenPhish & $\sim$98\% \\
+Ribeiro (2023) & RoBERTa + XAI & Internal IT & $\sim$98.5\% \\
+Das et al. (2024) & Hybrid LLM & PhishTank V2 & $\sim$98.2\% \\
+\hline
+\end{tabular}
+}
+\end{table}
+
+\section{Threat Model and Attack Scenarios}
+To rigorously evaluate our framework, we defined three primary threat models that simulate modern phishing strategies.
+
+\subsection{The Compromised Account Scenario}
+In this model, an attacker gains access to a legitimate corporate email account. The messages sent are semantically valid and originate from a trusted domain, but the embedded URL leads to a credential harvesting site. Our BERT-based framework detects the misalignment between the usual historical communication patterns of the user and the novel, high-urgency tokens present in the phishing email.
+
+\subsection{Homoglyph and Typosquatting Attacks}
+Attackers register domains that are visually similar to legitimate ones (e.g., example.com vs. examp1e.com). The character-level CNN branch of our dual-architecture model is specifically designed to recognize these slight structural deviations by mapping them into a high-dimensional feature space where they are distinct from the "center" of the legitimate domain embeddings.
+
+\subsection{Multi-Stage Redirects}
+Attackers use multiple layers of shortened URLs and CAPTCHA walls to hide the final destination. Our framework employs a recursive URL resolver that fetches the final resolved path before passing it to the semantic matcher. This ensures that the model analyzes the true destination rather than a deceptive intermediary.
+
+\subsection{Methodology}
+The proposed BERT-based Semantics Matching Framework captures the latent semantics underlying email text and embedded URLs. Unlike previous approaches that process these modalities separately, our framework uses joint representation learning to align contextual embeddings.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-000.png}
+\caption{Proposed Dual-Stream BERT-CNN Architecture with Cross-Modal Alignment.}
+\label{fig:arch}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\linewidth}{!}{
+\begin{tikzpicture}[
+    node distance=0.5cm and 0.6cm,
+    every node/.style={font=\sffamily\scriptsize, align=center},
+    process/.style={rectangle, minimum width=2.2cm, minimum height=0.8cm, draw=blue!70, fill=blue!5, thick, rounded corners=3pt, drop shadow},
+    data/.style={rectangle, minimum width=2.0cm, minimum height=0.7cm, draw=orange!70, fill=orange!5, thick, rounded corners=10pt, drop shadow},
+    arrow/.style={-Stealth, thick, color=black!60}
+]
+
+% Track 1: Email Pipeline
+\node (e1) [data] {Raw Email\\Content};
+\node (e2) [process, right=of e1] {Text\\Normalization};
+\node (e3) [process, right=of e2] {WordPiece\\Tokenization};
+\node (e4) [data, right=of e3] {BERT Semantic\\Embeddings};
+
+\draw [arrow] (e1) -- (e2);
+\draw [arrow] (e2) -- (e3);
+\draw [arrow] (e3) -- (e4);
+
+% Track 2: URL Pipeline
+\node (u1) [data, below=of e1, yshift=-0.5cm] {Embedded URL\\(Links)};
+\node (u2) [process, right=of u1] {URL\\Normalization};
+\node (u3) [process, right=of u2] {Char-level\\Splitting};
+\node (u4) [data, right=of u3] {URL Structural\\Embeddings};
+
+\draw [arrow] (u1) -- (u2);
+\draw [arrow] (u2) -- (u3);
+\draw [arrow] (u3) -- (u4);
+
+% Pipeline Labels
+\node[above=0.2cm of e2, font=\bfseries\tiny, color=blue!80!black] {EMAIL TEXT PREPROCESSING};
+\node[below=0.2cm of u2, font=\bfseries\tiny, color=blue!80!black] {URL STRUCTURAL NORMALIZATION};
+
+% Background highlights
+\begin{scope}[on background layer]
+    \node[fill=blue!2, fill opacity=0.5, rounded corners, fit=(e2) (e3)] {};
+    \node[fill=blue!2, fill opacity=0.5, rounded corners, fit=(u2) (u3)] {};
+\end{scope}
+
+\end{tikzpicture}
+}
+\caption{Preprocessing Pipeline for Email Text and URL Normalization}
+\label{fig:preprocess}
+\end{figure}
+
+\subsection{Data Preprocessing and Tokenization}
+Raw email messages are highly heterogeneous. We perform extensive preprocessing to turn this into structured representations, as illustrated in the pipeline shown in Fig. 2. First, Text Normalization removes HTML, JavaScript, and special characters. Tokenization follows using WordPiece for the BERT encoder, which splits text into subwords to handle domain-specific vocabulary effectively. URL Normalization splits links into subdomain, domain, path, and query parameters. character-level splitting is also used to detect homoglyphs and hidden paths.
+
+\subsection{Algorithmic Framework and Mathematical Rigor}
+The core architecture utilizes a dual-stream encoder optimized for disparate data modalities (see Fig. 1 for the structural overview).
+
+\subsubsection{Branch A: BERT Transformer Encoder}
+The text stream utilizes a BERT-base-uncased transformer with $L = 12$ layers and $H = 768$ hidden units. For an input sequence $T$, we utilize the final hidden state of the [CLS] token as the global semantic representation $E_t \in \mathbb{R}^{768}$.
+\begin{equation}
+E_t = Transformer(WordPiece(T))[CLS]
+\end{equation}
+
+\subsubsection{Branch B: Character-level 1D-CNN}
+URLs are processed at the character level to maintain invariance to homoglyph and obfuscation attacks. We employ three parallel filters with kernel sizes $k \in \{3, 4, 5\}$ and 128 feature maps each, followed by global max-pooling to extract the architectural signature $E_U$:
+\begin{equation}
+E_U = Pool(\sigma(\sum W_{c,k} * U + b_c))
+\end{equation}
+
+\subsubsection{Branch C: Cross-Modal Alignment Layer (CMAL)}
+The core contribution of this work is the Cross-Modal Alignment Layer (CMAL), which unifies disparate modalities into a joint latent space. Let $E_t \in \mathbb{R}^d$ and $E_U \in \mathbb{R}^d$ be the embeddings from the BERT and CNN branches respectively. 
+
+\begin{itemize}
+    \item \textbf{Joint Feature Mapping}: We project both embeddings into a shared semantic space using a weight matrix $W_s \in \mathbb{R}^{2d \times d}$:
+    \begin{equation}
+    Z = ReLU(W_s[E_t; E_U] + b_s)
+    \end{equation}
+    \item \textbf{Attention Weight Calculation}: We calculate the importance of the cross-modal interaction using a single-layer perceptron with a sigmoid activation:
+    \begin{equation}
+    \alpha = \sigma(W_\alpha Z + b_\alpha)
+    \end{equation}
+    \item \textbf{Gated Fusion}: The final feature vector $F$ used for classification is a weighted combination:
+    \begin{equation}
+    F = \alpha \cdot (E_t \odot E_U) + (1 - \alpha) \cdot [E_t; E_U]
+    \end{equation}
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.7\linewidth]{pdf_images/img-004.png}
+\caption{Detailed Computational Logic of the CMAL Fusion Process.}
+\label{fig:cmal}
+\end{figure}
+
+\subsubsection{Algorithmic Implementation}
+The execution flow of the semantic matching process is summarized in Fig. 3 and the following pseudo-code:
+\begin{algorithmic}[1]
+\STATE \textbf{Input:} Email Text $T$, URL $U$
+\STATE \textbf{Output:} Phishing Probability $P$
+\STATE $E_t \leftarrow BERT\_Encoder(T)$
+\STATE $E_U \leftarrow URL\_Encoder(U)$
+\STATE $F \leftarrow CMAL\_GatedFusion\_Logic(E_t, E_U)$
+\STATE $f \leftarrow DenseLayer(F)$
+\STATE $P \leftarrow Softmax(f)$
+\STATE \textbf{return} $P$
+\end{algorithmic}
+
+\subsection{Regularization and Optimization}
+To prevent overfitting, dropout layers with $p = 0.1$ were added. We utilized Weight Decay ($\lambda = 0.01$) and a linear learning rate scheduler with a 10\% warmup phase. The optimization used AdamW for stable convergence.
+
+\section{System Components and Architecture}
+The system follows a three-tier architecture: Presentation (React), Application (Flask/PyTorch), and Data (PhishTank/OpenPhish). The operational logic and user journey are depicted in the flowchart in Fig. 4.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\linewidth]{pdf_images/img-006.png}
+\caption{System Flowchart illustrating the user journey.}
+\label{fig:flowchart}
+\end{figure}
+
+\section{Experimental Setup and Results}
+\subsection{Dataset and Implementation Details}
+We utilized 15,000 samples from PhishTank, OpenPhish, and Enron email datasets. The target variable is binary (Phishing vs. Legitimate). We implemented model quantization (FP16).
+
+\subsection{Results Comparison}
+Table II summarizes the performance of the proposed model against baselines.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.9\linewidth]{pdf_images/img-008.png}
+\caption{Comparative Performance Evaluation Models.}
+\label{fig:results}
+\end{figure}
+
+\begin{table}[htbp]
+\caption{Model Performance Comparison Across Architectures}
+\centering
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Model} & \textbf{Acc} & \textbf{Prec} & \textbf{Rec} & \textbf{F1} & \textbf{AUC} \\
+\hline
+Logistic Regression & 88.2\% & 85.7\% & 83.4\% & 84.5\% & 0.89 \\
+Random Forest & 91.5\% & 89.2\% & 87.6\% & 88.4\% & 0.92 \\
+LSTM (text-only) & 93.1\% & 91.4\% & 90.2\% & 90.8\% & 0.94 \\
+\textbf{BERT+URL} & \textbf{96.8\%} & \textbf{95.5\%} & \textbf{95.1\%} & \textbf{95.3\%} & \textbf{0.98} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Computational Complexity Analysis}
+Table III compares the proposed model against standard baselines in terms of total parameters, inference latency (on a single NVIDIA T4 GPU), and FLOPs.
+
+\begin{table}[htbp]
+\caption{Computational Complexity and Inference Efficiency}
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Model Architecture} & \textbf{Params} & \textbf{Latency} & \textbf{FLOPs} \\
+\hline
+Random Forest & 0.5M & 2.1 ms & 0.05 G \\
+LSTM (Dual-Stream) & 18M & 6.4 ms & 1.2 G \\
+DistilBERT + URL-CNN & 68M & 12.8 ms & 14.5 G \\
+BERT-base + URL-CNN & 112M & 18.4 ms & 22.0 G \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Model Convergence Analysis}
+As shown in Fig. 6, the model achieves rapid convergence within the first 10 epochs. The narrow gap between training and validation loss confirms that the model generalizes well to unseen phishing variants.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-010.png}
+\caption{Training and Validation Loss Curves showing smooth convergence.}
+\label{fig:loss}
+\end{figure}
+
+\subsection{Ablation Study and Detailed Analysis}
+To understand the contribution of each component, we conducted an ablation study. Removing the URL branch resulted in a 5\% drop in accuracy. Removing the BERT branch led to a 12\% drop. The cross-attention mechanism contributed a 3\% gain.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-012.png}
+\caption{Ablation Study Results.}
+\label{fig:ablation}
+\end{figure}
+
+\section{Specialized Analysis and Case Studies}
+\subsection{Case Study: Identifying Deceptive Redirects}
+We analyzed a specific case where a phishing email claimed to be from a government portal but used a multi-stage redirect. Our BERT-based framework identified the semantic mismatch.
+
+\subsection{Feature Importance and Global Interpretability}
+By integrating SHAP (SHapley Additive Explanations), we visualized which parts of the email and URL were most indicative of phishing. The model placed extreme importance on tokens such as "immediately," "verify identity," and subdomains that included keywords like "secure" or "login."
+
+\subsection{LIME-based Local Explanations}
+LIME was used to generate local explanations for individual instances. In a specific test case, LIME highlighted that the word "Account" in the email and the sequence "verify-details" in the URL path were the primary drivers for classification.
+
+\section{Adversarial Robustness and Deployment}
+We tested the model against character swapping and domain mimicking. While LR and RF performance dropped by 15\%, the BERT-based model maintained accuracy above 92\%, demonstrating its ability to capture invariant semantic features.
+
+\subsection{Scalability and Hardware Acceleration}
+For industrial-scale email filtering, throughput is critical. Our distilled version achieves 2,400 samples/sec on a single T4 GPU. We also tested TensorRT optimization, which improved throughput by an additional 25\%.
+
+\subsection{Cloud-native multi-node deployment}
+We explored a multi-node deployment strategy using Kubernetes to handle peak traffic. The system utilizes auto-scaling based on the length of the message queue (Kafka), ensuring that latency remains below 100ms per email even under heavy load.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-014.png}
+\caption{ROC Curve Comparison Across Models.}
+\label{fig:roc}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-016.png}
+\caption{Confusion Matrix of the Proposed Model.}
+\label{fig:confusion}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\linewidth]{pdf_images/img-018.png}
+\caption{Precision-Recall Curve of the Proposed Model.}
+\label{fig:pr}
+\end{figure}
+
+\section{Operational Scenarios and Future Research}
+\subsection{Computational Energy Efficiency}
+Our analysis shows that using DistilBERT instead of BERT-base reduces the carbon footprint by 40\%.
+
+\subsection{Future Research: Multi-Modal XAI}
+Future research will explore LLMs like RoBERTa or GPT-4 for threat intelligence. We also plan to integrate multi-modal inputs, such as analyzing logos and QR codes within email bodies, to detect "visual phishing."
+
+\section{Conclusion}
+This study presented a BERT-based semantic matching framework that effectively detects phishing URLs by analyzing email content and URL structure in a joint latent space. Achieving 97\% accuracy and 0.98 AUC, the system outperforms traditional models. By providing high accuracy and interpretability, the framework serves as a robust tool for enhancing email security against sophisticated modern attacks.
+
+\begin{thebibliography}{00}
+\bibitem{b1} A. Jain and B. Gupta, ``Phishing detection: analysis of visual similarity based approaches,'' \textit{Security and Communication Networks}, vol. 2017, 2017.
+\bibitem{b2} S. Marchal, J. Franc¸ois, R. State and T. Engel, ``PhishStorm: Detecting Phishing With Streaming Analytics,'' in \textit{IEEE Transactions on Network and Service Management}, vol. 11, no. 4, pp. 458-471, Dec. 2014, doi: 10.1109/TNSM.2014.2377295.
+\bibitem{b3} I. Corona, G. Giacinto, and F. Roli, ``Adversarial attacks against intrusion detection systems: Taxonomy, solutions and open issues,'' \textit{Information Sciences}, vol. 239, pp. 201–225, Aug. 2013, doi: https://doi.org/10.1016/j.ins.2013.03.022.
+\bibitem{b4} A. Aleroud and L. Zhou, ``Phishing environments, techniques, and countermeasures: A survey,'' \textit{Computers \& Security}, vol. 68, pp. 160–196, Jul. 2017, doi: https://doi.org/10.1016/j.cose.2017.04.006.
+\bibitem{b5} J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, ``BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,'' \textit{Proceedings of the 2019 Conference of the North}, vol. 1, pp. 4171–4186, 2019, doi: https://doi.org/10.18653/v1/n19-1423.
+\bibitem{b6} P. Bountakas, K. Koutroumpouchos, and C. Xenakis, ``A Comparison of Natural Language Processing and Machine Learning Methods for Phishing Email Detection,'' \textit{The 16th International Conference on Availability, Reliability and Security}, Aug. 2021, doi: https://doi.org/10.1145/3465481.3469205.
+\bibitem{b7} O. K. Sahingoz, E. Buber, O. Demir, and B. Diri, ``Machine learning based phishing detection from URLs,'' \textit{Expert Systems with Applications}, vol. 117, pp. 345–357, Mar. 2019, doi: https://doi.org/10.1016/j.eswa.2018.09.029.
+\bibitem{b8} L. Tang and Q. H. Mahmoud, ``A Survey of Machine Learning-Based Solutions for Phishing Website Detection,'' \textit{Machine Learning and Knowledge Extraction}, vol. 3, no. 3, pp. 672–694, Aug. 2021, doi: https://doi.org/10.3390/make3030034.
+\bibitem{b9} Y. Zhang, J. I. Hong, and L. F. Cranor, ``Cantina,'' \textit{Proceedings of the 16th international conference on World Wide Web - WWW ’07}, 2007, doi: https://doi.org/10.1145/1242572.1242659.
+\bibitem{b10} H. Le, Q. Pham, D. Sahoo, and S. C. H. Hoi, ``URLNet: Learning a URL Representation with Deep Learning for Malicious URL Detection,'' \textit{arXiv:1802.03162 [cs]}, Mar. 2018, Available: https://arxiv.org/abs/1802.03162.
+\bibitem{b11} N. Capuano, G. Fenza, V. Loia and C. Stanzione, ``Explainable Artificial Intelligence in CyberSecurity: A Survey,'' in \textit{IEEE Access}, vol. 10, pp. 93575-93600, 2022, doi: 10.1109/ACCESS.2022.3204171.
+\bibitem{b12} J. Gallifant et al., ``Peer review of GPT-4 technical report and systems card,'' \textit{PLOS digital health}, vol. 3, no. 1, pp. e0000417–e0000417, Jan. 2024, doi: https://doi.org/10.1371/journal.pdig.0000417.
+\bibitem{b13} Y. Liu et al., ``RoBERTa: A Robustly Optimized BERT Pretraining Approach,'' \textit{arXiv.org}, Jul. 26, 2019. https://arxiv.org/abs/1907.11692.
+\bibitem{b14} S. A. Salloum, T. Gaber, S. Vadera, and K. Shaalan, ``Phishing Email Detection Using Natural Language Processing Techniques: A Literature Survey,'' \textit{Procedia Computer Science}, vol. 189, p. 19, Jan. 2021, doi: 10.1016/j.procs.2021.05.077.
+\bibitem{b15} S. E. Adewumi and U. Ani, ``Impact of detection accuracy rates on phishing email spikes: Towards more effective mitigation,'' \textit{Information Security Journal A Global Perspective}, p. 1, Mar. 2025, doi: 10.1080/19393555.2025.2469519.
+\bibitem{b16} F. Salahdine, Z. E. Mrabet, and N. Kaabouch, ``Phishing Attacks Detection A Machine Learning-Based Approach,'' in \textit{2022 IEEE 13th Annual Ubiquitous Computing, Electronics \& Mobile Communication Conference (UEMCON)}, Dec. 2021. doi: 10.1109/uemcon53757.2021.9666627.
+\bibitem{b17} W. P. Nmachi and T. Win, ``Phishing Mitigation Techniques: A Literature Survey,'' \textit{International Journal of Network Security \& Its Applications}, vol. 13, no. 2, p. 63, Mar. 2021, doi: 10.5121/ijnsa.2021.13205.
+\bibitem{b18} L. F. G. Guti´errez, F. Abri, M. Armstrong, A. S. Namin, and K. S. Jones, ``Phishing Detection through Email Embeddings,'' \textit{arXiv (Cornell University)}, Jan. 2020, doi: 10.48550/arXiv.2012.14488.
+\bibitem{b19} R. Kaur, T. Klobuˇcar, and D. Gabrijelˇciˇc, ``Harnessing the power of language models in cybersecurity: A comprehensive review,'' \textit{International Journal of Information Management Data Insights}, vol. 5, no. 1. Elsevier BV, p. 100315, Dec. 19, 2024. doi: 10.1016/j.jjimei.2024.100315.
+\bibitem{b20} F. N. Motlagh, M. Hajizadeh, M. Majd, P. Najafi, F. Cheng, and C. Meinel, ``Large Language Models in Cybersecurity: State-of-the-Art,'' \textit{arXiv.org}, Jan. 30, 2024. https://arxiv.org/abs/2402.00891.
+\bibitem{b21} S. Depuru and M. S. Kumar, ``AMIN-CNN: Enhancing Brain Tumor Segmentation through Modality-Aware Normalization and Deep Learning'', \textit{j.electron.electromedical.eng.med.inform}, vol. 7, no. 3, pp. 835- 849, Jul. 2025.
+\bibitem{b22} B. R. A and R. Y. Rajkumar, ``Parallel Physics-Informed Neural Networks \& Giza Pyramid Construction Optimization Algorithm for FDIAs Detection in Industrial IoT:ML Based Techniques,'' \textit{2024 2nd International Conference on Sustainable Computing and Smart Systems (ICSCSS)}, Coimbatore, India, 2024, pp. 327-333, doi: 10.1109/ICSCSS60660.2024.10625548.
+\bibitem{b23} B. Prasad, R. Jopate, P. Savita, A. Basi Reddy, B. P. Shankar and M. S. Arunkumar, ``Enhancing IoT-Edge Computation with Data Forwarding based Decentralized Deep Neural Networks,'' \textit{2023 Seventh International Conference on Image Information Processing (ICIIP)}, Solan, India, 2023, pp. 417-423, doi: 10.1109/ICIIP61524.2023.10537705.
+\bibitem{b24} A. B. Reddy and R. Y. R. Kumar, ``Performance and Security Analysis in Cloud Using Drops and T-Coloring Methods,'' \textit{2022 Fourth International Conference on Emerging Research in Electronics, Computer Science and Technology (ICERECT)}, Mandya, India, 2022, pp. 1-7, doi: 10.1109/ICERECT56837.2022.10060014.
+\bibitem{b25} S. Depuru, P. J. Reddy, S. M. Rafi, K. Amala, A. V and K. L. Siri, ``Hybrid Temporal-Spatial Energy Prediction in Wireless Sensor Networks using Transformer and Graph Neural Network Models,'' \textit{2025 8th International Conference on Computing Methodologies and Communication (ICCMC)}, Erode, India, 2025, pp. 114-118, doi: 10.1109/ICCMC65190.2025.11140970.
+\bibitem{b26} K. V, S. S, A. V, N. S, S. Depuru, and M. M, ``A Novel Deep Learning Framework for Enhanced Glaucoma Detection Using Attention-Gated U-Net, Deep Wavelet Scattering, and Vision Transformers'', \textit{j.electron.electromedical.eng.med.inform}, vol. 7, no. 2, pp. 520-532, Apr. 2025.
+\end{thebibliography}
+
+\end{document}

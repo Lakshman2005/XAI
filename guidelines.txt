@@ -1,0 +1,440 @@
+Department of Computer Science and Engineering
+Date: 25-03-2026
+
+Capstone Project Report Guidelines
+The following format and guidelines should be adhered by all 8th Semester B.Tech.
+CSE students while submitting their capstone project report.
+Format:
+1.
+
+Wrapper (color must be sea blue).
+
+2.
+
+First page same as cover page printed on white paper.
+
+3.
+
+Certificate
+
+4.
+
+Acknowledgement
+
+5.
+
+Declaration
+
+6.
+
+Vision and Mission of MBU
+
+7.
+
+Vision and Mission of School of Computing
+
+8.
+
+Vision and Mission of CSE Department
+
+9.
+
+Program Educational Objectives of B.Tech. CSE
+
+10.
+
+Program Outcomes of B.Tech. CSE
+
+11.
+
+Program Specific Outcomes of B.Tech. CSE
+
+12.
+
+Course Outcomes and CO-PO Mapping of Capstone Project
+
+13.
+
+Table of Contents
+
+14.
+
+Abstract (not more than 200 words).
+
+15.
+
+List of Acronyms
+
+16.
+
+List of Figures
+
+17.
+
+List of Tables
+
+18.
+
+Introduction
+
+(Chapter 1)
+
+Introduction
+Problem Statement
+Objectives
+Scope
+Applications
+Limitations
+19.
+
+Literature Survey
+
+(Chapter 2)
+
+This is a review of established knowledge (literature overview), which is
+relevant to the main topic. It may include historical review, a critical
+account of more recent work on exposition of theory and technique used
+for the practical work.
+
+1
+
+20.
+
+Analysis & Design
+
+(Chapter 3)
+
+21.
+
+Implementation
+
+(Chapter 4)
+
+22.
+
+Execution Procedure and Testing
+
+(Chapter 5)
+
+23.
+
+Results & Performance Evaluation
+
+(Chapter 6)
+
+24.
+
+Conclusion and Future Work
+
+(Chapter 7)
+
+25.
+
+Appendix
+A. Sample Program Code
+
+26.
+
+References
+
+27.
+
+Research Papers Published
+
+Note:
+
+✓ Chapter 1–7 must be 70–75 pages.
+✓ “Item 25: Appendix A. Sample Program Code” should be limited to
+15 pages.
+
+✓ Batches who have published research papers, should exclude:
+“Item 25: Appendix A. Sample Program Code”
+
+✓ Batches who have NOT published research papers, should exclude:
+“Item 27: Research Papers Published”
+
+✓ Total report length should not exceed 100-110 pages.
+
+2
+
+Capstone Project Report Formatting Guidelines:
+1.
+
+Font Specifications
+Item
+
+Font Type
+
+Font Size
+
+Style
+
+Headings 1
+
+Verdana
+
+14
+
+Bold
+
+Headings 2
+
+Verdana
+
+12
+
+Bold
+
+Headings 3
+
+Verdana
+
+12
+
+Bold, Italic
+
+Text
+
+Verdana
+
+10
+
+Regular
+
+Line Spacing
+
+1.5 Lines
+
+Paragraph Spacing for
+Headings
+
+Before: 12 pt
+After: 6 pt
+
+Paragraph Spacing for Text
+
+Before: 0 pt
+After: 6 pt
+
+First Line Indentation
+
+2.
+
+0.2 inches (for each paragraph)
+
+Tables, Figures, Equations Formatting
+
+Item
+
+Specifications
+
+Figures &
+Tables
+
+All figures and tables must be properly numbered,
+captioned, and cited in the text.
+
+Equations
+
+All equations must be numbered and cited in the text.
+Use a consistent numbering format –
+Chapter Number.Figure Number
+Chapter Number.Table Number
+Chapter Number.Equation Number
+
+Numbering
+Format
+
+Ex: Chapter 3 , Figure 1 will be numbered as “Figure 3.1”
+Ex: Chapter 3 , Table 1 will be numbered as “Table 3.1”
+Ex: Chapter 3 , Equation 1 will be numbered as “Eq 3.1”
+Figures, Tables, and Equations should be numbered
+separately (e.g., Figure 1.1, Table 1.1, Equation (1.1)).
+
+Presentation
+Style
+
+Avoid unnecessary graphics, decorations, or excessive
+design elements in the report. Keep it clean and
+professional.
+
+3
+
+3.
+
+References Format (IEEE Style)
+All the sources (books, book chapters, journals, conference papers, thesis,
+online resources etc) referred to during the project work should be included in
+the References section. References should be listed at the end of the report in
+a numbered order, as per the IEEE style Ex: [1]. References should be
+numbered in the order that they have been cited in the text. All references
+must adhere to a standard and consistent format as follow.
+S.
+No.
+
+Source
+Type
+Journal
+Papers
+
+1
+
+IEEE Reference
+Format
+[#] Author(s), “Title of
+paper,” Journal Name,
+vol., no., pp., year.
+
+[#] Author(s), “Title of
+Conference paper,” in Proc. Conf.
+Papers
+Name, location, year,
+pp.
+[#] Author(s), Book
+Books
+Title. Location:
+Publisher, year.
+[#] Author(s), “Chapter
+title,” in Book Title,
+Book
+Editor(s), Ed(s).
+Chapters
+Location: Publisher,
+year, pp.
+
+2
+
+3
+
+4
+
+Online
+Resources
+
+5
+
+[#] Author(s), “Title,”
+Website/Source, year.
+[Online]. Available: URL.
+[Accessed: date].
+
+Example
+[1] A. Kumar and B. Singh,
+“Machine learning techniques,”
+IEEE Trans. on Computers, vol.
+69, no. 4, pp. 123–130, 2020.
+[2] A. Kumar, “Deep learning
+approach,” in Proc. IEEE Int.
+Conf. AI, Delhi, India, 2021, pp.
+45–50.
+[3] A. Kumar, Data Structures.
+New Delhi: McGraw Hill, 2019.
+[4] A. Kumar, “Neural
+networks,” in AI Handbook, B.
+Singh, Ed. New York: Springer,
+2020, pp. 100–120.
+[5] A. Kumar, “Introduction to
+AI,” GeeksforGeeks, 2022.
+[Online]. Available:
+https://www.geeksforgeeks.org.
+[Accessed: Jan. 10, 2023].
+
+At least 25 references to be included. Only relevant references to be
+included. At least 10 should be recent references from past 3 years.
+4.
+
+In-Text Citation (IEEE Style)
+All the references should be cited in the text. In IEEE style, references should
+be cited in the text using numbered brackets corresponding to the reference
+list. Each citation is indicated by a number in square brackets (e.g., [1], [2]).
+●
+
+The same reference number should be used every time the source is
+cited again.
+
+●
+
+Multiple references can be cited together (e.g., [2], [5], [7]) or as a
+range (e.g., [3]–[6]).
+
+4
+
+5.
+
+Printing Specifications
+Item
+Page Size
+
+A4
+
+Printing
+
+One-sided
+
+Binding
+
+Hard Bound
+
+The side (spine)
+of the report
+should include
+
+Joining Year-Passing out Year/Degree–Branch/Batch
+No./Title
+Example:
+2022–2026 / B.Tech.–CSE / A1-04 / Adaptive On The
+Fly Compression
+
+Page Margins
+
+Left: 1.3 inches
+Right, Top, Bottom : 1 inch
+
+Page Layout
+Requirements
+
+Each page of the report must include:
+● Header
+Top right corner: Chapter name
+● Footer
+Bottom left corner: Dept. of CSE
+Bottom right corner: Page number
+
+No. of Copies of
+Project Reports
+to be submitted
+
+6.
+
+Specifications
+
+Soft copy to the project supervisor and section
+coordinator.
+1 Hard Copy for each student.
+1 Hard Copy for the supervisor (on request)
+
+Ethics
+✔ All work presented in the project report must adhere to academic and
+professional ethical standards. Proper acknowledgment and citation of all
+referenced sources should be ensured to avoid plagiarism. Any form of data
+manipulation, falsification, or unauthorized use of others’ work is strictly
+prohibited. The report should reflect originality, honesty, and integrity in
+both content and presentation.
+✔ The project work must not present someone else’s work as one’s own. Such
+an act is considered a serious violation by professional institutions.
+However, the work of others may be included in the report, provided that
+all such contributions are clearly identified and properly acknowledged.
+✔ Manipulation of results is regarded as a serious offence, whether it involves
+fabricating results or altering them to fit expected outcomes. Examiners will
+treat any violations of these rules very strictly, which may lead to rejection
+of the project.
+
+7.
+
+Before final printing, the students are instructed to submit draft copy
+to the respective project supervisor for approval.
+
+Head-CSE
+5
+
+

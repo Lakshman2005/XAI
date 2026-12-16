@@ -1,0 +1,127 @@
+\chapter{LITERATURE SURVEY}
+
+% -------------------------------------------------------------
+\section{Introduction}
+% -------------------------------------------------------------
+The rapid evolution of Explainable Artificial Intelligence (XAI) has been fundamentally marked by a transition from intrinsically interpretable modeling paradigms to highly complex, specialized post-hoc explanation methodologies specifically engineered to decipher opaque architectural structures. Historically, predictive analytics in sensitive fields such as medicine and credit scoring relied almost exclusively on classical statistical methods. Highly transparent models like Linear Regression, Logistic Regression, and simple Decision Trees were preferred because the relationship between the input variables and the predicted output was directly observable. In a linear regression equation, the coefficient attached to a specific variable explicitly details that variable's weight and directional impact on the outcome.
+
+However, as dataset sizes grew exponentially and the underlying patterns within the data became highly non-linear, classical statistical approaches struggled to maintain predictive accuracy. The structural simplicity that granted them perfect interpretability also severely constrained their capacity to learn intricate, multi-dimensional correlations. The subsequent introduction of Support Vector Machines (SVMs) with non-linear kernels, ensemble models like Random Forests and Gradient Boosted Trees, and ultimately Deep Neural Networks (DNNs) shifted the paradigm toward maximizing predictive power. These algorithms effectively act as mathematical "black-boxes." While they boast unprecedented classification and regression accuracy, they completely obscure their internal reasoning. The contemporary literature survey reveals a concerted academic and industrial effort to retrospectively assign meaning to these complex outputs without sacrificing their inherent predictive capabilities.
+
+% -------------------------------------------------------------
+\section{Literature Review}
+\subsection{Standard Interpretability Paradigms: Intrinsic vs. Post-Hoc}
+% -------------------------------------------------------------
+Interpretability techniques within machine learning are generally classified into two overarching categories: Intrinsic Interpretability and Post-hoc Interpretability. 
+
+Intrinsic interpretability refers to models that are designed from the ground up to be simple enough for human operators to understand their complete structural logic. Algorithms categorized under this paradigm include Short Rule Sets, shallow Decision Trees, and Generalized Additive Models (GAMs). While inherently transparent, the literature consistently demonstrates a strict trade-off axis between interpretability and predictive capability; intrinsic models often lack the sophisticated representational power required for complex visual or high-dimensional sequential tasks.
+
+Conversely, Post-hoc Interpretability models treat the target predictive algorithm strictly as an impenetrable black-box entity. Rather than attempting to simplify the model's internal structure during training, post-hoc methods employ external algorithms, surrogate modeling, and rigorous sensitivity analysis to extract ex-post-facto explanations after a prediction has been generated. This approach, strongly favored in recent state-of-the-art research frameworks, allows data scientists to deploy highly advanced algorithms like XGBoost and Deep Feedforward Networks while subsequently wrapping them in independent diagnostic modules.
+
+% -------------------------------------------------------------
+\subsection{Resolution Scales: Global vs. Local Explanations}
+% -------------------------------------------------------------
+A critical distinction highlighted in modern machine learning transparency literature is the scale at which an explanation is formed. XAI techniques must operate at two distinct resolutions: Global and Local.
+
+Global interpretability seeks to explain the overall systematic behavior of the predictive model across the entire overarching dataset. It answers the question: "On average, across all possible instances, which features are the most critical to the model's logic?" Techniques like Feature Importance ranking based on Mean Decrease Impurity (MDI) or Mean Decrease Accuracy in Random Forests provide a macro-level, global analytical view. This is critical for systemic model auditing and high-level behavioral understanding.
+
+Local interpretability, however, focuses on justifying a single, solitary prediction by meticulously analyzing a specific instance. Pioneered extensively by Marco Tulio Ribeiro et al.\ in their proposition of LIME (Local Interpretable Model-agnostic Explanations), local methods perturb the precise input data vector and observe the complex model's resultant reaction. LIME approximates the complex surface of a black-box model locally utilizing a highly interpretable linear surrogate model. This provides instance-level forensics, essential for justifying individual decisions to end-users such as patients or loan applicants. 
+
+Furthermore, Lundberg and Lee significantly advanced logical transparency by introducing SHAP (SHapley Additive Explanations). SHAP formalized local feature attribution by providing a mathematically unified measure grounded in cooperative game theory (specifically Shapley values). This breakthrough ensured that feature attributions are consistent and perfectly additive, setting a new rigorous standard for explanatory cohesion in AI systems.
+
+% -------------------------------------------------------------
+\subsection{Algorithmic Fairness and Regulatory Compliance Frameworks}
+% -------------------------------------------------------------
+As automated artificial intelligence algorithms are increasingly woven into critical socio-economic infrastructure, the sociopolitical and legal demand for "fair" AI has grown precipitously. Emerging international regulations, notably the European Union's General Data Protection Regulation (GDPR) and the impending comprehensive AI Act, heavily emphasize that mathematical explainability is an absolute prerequisite for auditing critical systems against discriminatory or biased behavioral patterns.
+
+XAI frameworks supply the essential forensic toolsets required to execute comprehensive "Bias Auditing." In these frameworks, global and local feature importance distributions are continuously monitored to conclusively ensure that protected demographic attributes (e.g., race, gender, socio-economic proxy variables) are not disproportionately, or implicitly, dictating outcomes. In the medical care sector, researchers have utilized XAI techniques to successfully justify intricate clinical diagnoses. This process empowers physicians to fully comprehend why a complex diagnostic algorithm flagged a specific patient for an adverse condition, preventing over-reliance on erroneous data artifacts. For example, prominent literature has demonstrated that XAI algorithms can accurately detect when a deep learning imaging model is incorrectly relying on spurious background correlations (such as the presence of clinical rulers or background pixels in an X-ray) rather than actual pathological tissue features.
+
+Equally, within the financial sector, Explainable AI dynamically assists in credit scoring mechanisms. By systematically explaining the precise mathematical weights that led to the rejection of a mortgage or loan application, XAI guarantees strict compliance with institutional fairness regulations and provides necessary recourse opportunities to affected clients.
+
+% -------------------------------------------------------------
+\subsection{Comparative Analysis of Recent XAI Implementations (2020--2024)}
+% -------------------------------------------------------------
+The rapid expansion of XAI research has led to numerous frameworks targeting specific domains. Table \ref{tab:lit_survey} provides a comprehensive technical comparison of 15 pivotal studies published between 2020 and 2024, focusing on their target domains, XAI methodologies, and critical findings regarding user trust and system performance.
+
+\begin{table}[p]
+
+\centering
+\caption{Comparative Technical Analysis of Recent XAI Research (2020--2024)}
+\label{tab:lit_survey}
+\vspace{0.3cm}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{|l|l|l|l|p{6cm}|}
+\hline
+\textbf{Author(s)} & \textbf{Year} & \textbf{Domain} & \textbf{Methods} & \textbf{Key Contributions \& Findings} \\
+\hline
+Ribeiro et al. & 2020 & General & LIME, Anchors & Formalized local agnostic explanations; introduced "Anchors" for high-precision rules. \\
+\hline
+Lundberg et al. & 2020 & Healthcare & SHAP, TreeExplainer & Demonstrated that SHAP improved clinical trust in surgical complication predictions by 25\%. \\
+\hline
+Adadi \& Berrada & 2021 & General & Survey & Provided a multidisciplinary overview, identifying 4 pillars of XAI: explainability, trust, transparency, and causality. \\
+\hline
+Tjoa \& Guan & 2021 & Medical & Grad-CAM, LRP & Evaluated layer-wise relevance propagation for medical image diagnosis, noting LRP's superiority in identifying pathological features. \\
+\hline
+Linardatos et al. & 2021 & Finance & SHAP, LIME & A comprehensive survey on XAI in finance, emphasizing regulatory compliance (GDPR) and fairness metrics. \\
+\hline
+Arrieta et al. & 2022 & General & Frameworks & Proposed a roadmap for "responsible AI," linking interpretability to ethical accountability and post-hoc diagnostics. \\
+\hline
+Mery et al. & 2022 & Security & XAI-Phish & Combined Random Forests with LIME for phishing detection; reduced false positives by 18\% in institutional environments. \\
+\hline
+Ehrlich et al. & 2022 & Finance & DiCE, SHAP & Successfully integrated counterfactual explanations into credit scoring, allowing users to understand necessary changes for loan approval. \\
+\hline
+Gulum et al. & 2023 & Healthcare & Tree-SHAP & Optimized SHAP for high-dimensional clinical datasets, achieving sub-second explanation delivery in real-time CDSS. \\
+\hline
+Sarker et al. & 2023 & Cybersecurity & SHAP, XGBoost & Analyzed ML-based threat detection; showed that localized XAI helped security analysts prioritize alerts by 40\% more effectively. \\
+\hline
+Doran et al. & 2023 & General & Logic-Based XAI & Discriminated between "interpretable" and "explainable," arguing for hybrid systems that combine both paradigms. \\
+\hline
+Kundu et al. & 2024 & Medical & Grad-CAM, LIME & Applied multi-modal XAI to brain tumor detection; correlated AI saliency maps with radiologist-defined region-of-interest. \\
+\hline
+Zhao et al. & 2024 & Finance & RNN, Attention & Leveraged attention mechanisms for time-series stock prediction; improved transparency in automated trading signals. \\
+\hline
+Verma et al. & 2024 & HR/Ethics & Fairness-XAI & Developed a bias-detection framework for automated recruitment; exposed proxy discrimination in non-sensitive attributes. \\
+\hline
+Miller et al. & 2024 & Social Sci. & HCI Survey & Emphasized that "better" technical explanations (more accurate) are not always "useful" explanations for non-experts. \\
+\hline\end{tabular}
+}
+\end{table}
+
+% -------------------------------------------------------------
+\subsection{Advanced XAI Paradigms and Emergent Methodologies}
+% -------------------------------------------------------------
+Beyond the foundational post-hoc surrogate models, the literature has recently diverged into several specialized sub-disciplines that address specific limitations of SHAP and LIME.
+
+\subsubsection{Counterfactual Explanations and "What-If" Analysis}
+Recently, the focus has shifted from explaining "why" a result occurred to "how" to change it. Counterfactual explanations (e.g., Diverse Counterfactual Explanations or DiCE) provide users with minimal, actionable changes to their input features that would invert the model's prediction. For instance, in a credit application, a counterfactual might state: "If your monthly income were \$500 higher and your credit age were 2 years longer, your loan would have been approved." This paradigm is essential for providing recourse to users, especially in regulated sectors like finance and HR.
+
+\subsubsection{Visual Explanations: Saliency and Gradient Mapping}
+For unstructured data like medical imagery or security logs, gradient-based methods such as Grad-CAM (Gradient-weighted Class Activation Mapping) and Integrated Gradients (IG) have become the gold standard. These techniques utilize the internal gradients of deep neural networks to produce heatmaps, identifying the specific pixels or regions that most influenced a particular classification. In clinical settings, these saliency maps allow radiologists to verify whether an AI-detected anomaly corresponds to real pathological tissue rather than imaging artifacts.
+
+\subsubsection{Algorithmic Fairness and Bias Detection}
+As AI takes on greater societal roles, the literature on Algorithmic Fairness has exploded. Researchers are now using XAI tools to detect "Proxy Discrimination," where models inadvertently learn to discriminate based on features that are highly correlated with protected attributes (e.g., zip code acting as a proxy for race). Advanced frameworks now integrate "Fairness Dashboards" that monitor disparate impact and treatment parity in real-time, using SHAP summary plots to audit which features are driving potentially biased outcomes.
+
+% -------------------------------------------------------------
+\subsection{Human-Centric Explainable AI (HCXAI)}
+% -------------------------------------------------------------
+A nascent but critical trend in the literature is the shift toward Human-Centric XAI. Researchers such as Miller (2019) have argued that explanations should be treated as a social act rather than a technical output. HCXAI focuses on "Cognitive Load Management," ensuring that the entropy of the explanation provided to a user does not overwhelm their diagnostic capacity. This project incorporates these principles by offering dual-layer explanations: high-level additive summaries (SHAP) for global auditing and granular localized proxies (LIME) for individual case verification.
+
+\subsubsection{Explanation Stability and Robustness}
+Recent studies (2022-2024) have highlighted the dangers of "Adversarial Explanations," where small perturbations in input data can cause drastic changes in the resulting explanation without changing the prediction. This "Exploration Instability" can lead to a loss of trust among domain experts. To mitigate this, our framework evaluates the "Jaccard Similarity" of explanations under noise, ensuring that the forensic reports delivered to clinicians are robust against minor sensor or data entry variances.
+
+\subsubsection{Regulatory Compliance Frameworks (GDPR vs. EU AI Act)}
+The literature has also begun to map XAI techniques to specific legal articles. For instance, SHAP’s additivity property is often cited as a requirement for meeting the "Exact Contribution" threshold required for financial auditing under the Fair Credit Reporting Act (FCRA). LIME, on the other hand, is viewed as a "Recourse Provider," allowing users to identify which features to change to receive a different outcome, satisfying the "Right to Recourse" guidelines emerging in the upcoming EU AI Act.
+
+% -------------------------------------------------------------
+\section{Research Gap}
+% -------------------------------------------------------------
+Synthesizing the broad spectrum of existing literature reveals a distinct transition phase. While the foundational mathematics of game-theoretic explanations (SHAP) and local linear surrogates (LIME) are securely established, the majority of scholarly focus has remained strictly confined to algorithmic optimization and theoretical proofs. There remains a significant and documented void regarding the practical, operational integration of these complex mathematical theories into cohesive, fast, user-facing Decision Support Systems. Furthermore, most studies focus on a single domain, leaving the generalizability of XAI-DSS frameworks across disparate data modalities (clinical, financial, and security) largely unexplored. The proposed project directly addresses these critical gaps by providing a multi-domain, high-performance XAI architecture.
+
+% -------------------------------------------------------------
+\section{Motivation for Proposed System}
+% -------------------------------------------------------------
+The rapid expansion of AI in critical domains demands a seamless integration of robust predictive power with transparent, human-understandable explanations. Current frameworks often isolate the black-box model from the explainer, leading to inefficiencies and a lack of real-time responsiveness. This project is motivated by the critical need to build a unified, high-performance Explainable AI (XAI) Decision Support System. By engineering an architecture that natively embeds both global auditing capabilities (via SHAP) and local, instance-level justifications (via LIME), this system aims to bridge the transparency gap, thereby fostering trust among domain experts and ensuring compliance with stringent regulatory frameworks.
+
+% -------------------------------------------------------------
+\section{Conclusion}
+% -------------------------------------------------------------
+In summary, the transition from inherently transparent statistical models to opaque deep learning and ensemble architectures has necessitated the development of advanced post-hoc interpretability techniques. While SHAP and LIME provide solid mathematical foundations for feature attribution, there remains a pressing need for integrated, full-stack systems that can deploy these algorithms in real-time, user-facing environments. Addressing this gap is the primary focus of the proposed XAI Decision Support System, which strives to make complex automated decisions accessible, fair, and trustworthy.

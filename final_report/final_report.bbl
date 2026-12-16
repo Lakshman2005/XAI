@@ -1,0 +1,1711 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{guidotti2018survey}{article}{}
+      \name{author}{6}{}{%
+        {{hash=da8fc5161754b324b4ac06cdfcb9f51e}{%
+           family={Guidotti},
+           familyi={G\bibinitperiod},
+           given={Riccardo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=2b005cc0cd264224d2555c63a72d798d}{%
+           family={Monreale},
+           familyi={M\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod}}}%
+        {{hash=a76ccbef49119aa2cc87d46090bea705}{%
+           family={Ruggieri},
+           familyi={R\bibinitperiod},
+           given={Salvatore},
+           giveni={S\bibinitperiod}}}%
+        {{hash=239ddb34b2b1f4cba06ecb606fca3560}{%
+           family={Turini},
+           familyi={T\bibinitperiod},
+           given={Franco},
+           giveni={F\bibinitperiod}}}%
+        {{hash=7b5335e9010800b63f5c2959f076d90f}{%
+           family={Giannotti},
+           familyi={G\bibinitperiod},
+           given={Fosca},
+           giveni={F\bibinitperiod}}}%
+        {{hash=a2cc2c3b41c34d28b00e8b61bf830b42}{%
+           family={Pedreschi},
+           familyi={P\bibinitperiod},
+           given={Dino},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ACM New York, NY, USA}%
+      }
+      \strng{namehash}{82f290714ed3cfe5fe35f2e58678f788}
+      \strng{fullhash}{3579dc0dfeb86c4d5f58a6a93ec112a3}
+      \strng{bibnamehash}{3579dc0dfeb86c4d5f58a6a93ec112a3}
+      \strng{authorbibnamehash}{3579dc0dfeb86c4d5f58a6a93ec112a3}
+      \strng{authornamehash}{82f290714ed3cfe5fe35f2e58678f788}
+      \strng{authorfullhash}{3579dc0dfeb86c4d5f58a6a93ec112a3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ACM computing surveys (CSUR)}
+      \field{number}{5}
+      \field{title}{A survey of methods for explaining black box models}
+      \field{volume}{51}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{1\bibrangedash 42}
+      \range{pages}{42}
+    \endentry
+    \entry{doshi2017towards}{article}{}
+      \name{author}{2}{}{%
+        {{hash=b01a5e92cd39a5551d74ab2393c7b9fd}{%
+           family={Doshi-Velez},
+           familyi={D\bibinithyphendelim V\bibinitperiod},
+           given={Finale},
+           giveni={F\bibinitperiod}}}%
+        {{hash=a11a6718c039f3e3f3f31167e5094c10}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Been},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \strng{fullhash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \strng{bibnamehash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \strng{authorbibnamehash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \strng{authornamehash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \strng{authorfullhash}{66c38242b4ecdd0e74f6a1fb48199a21}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1702.08608}
+      \field{title}{Towards a rigorous science of interpretable machine learning}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
+    \entry{samek2019explainable}{book}{}
+      \name{author}{5}{}{%
+        {{hash=7f49b6382ab4ca917a2aa2249f875f79}{%
+           family={Samek},
+           familyi={S\bibinitperiod},
+           given={Wojciech},
+           giveni={W\bibinitperiod}}}%
+        {{hash=e0889b25b37f68a2d73747dc5dfcb8a0}{%
+           family={Montavon},
+           familyi={M\bibinitperiod},
+           given={Grégoire},
+           giveni={G\bibinitperiod}}}%
+        {{hash=85ab53268da1006b51b453d57d3566f2}{%
+           family={Vedaldi},
+           familyi={V\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=7a7130546e0e77ad18f09ab8062ec764}{%
+           family={Hansen},
+           familyi={H\bibinitperiod},
+           given={Lars\bibnamedelima Kai},
+           giveni={L\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=9f1b6144a45b1967e989e74552e37ada}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Klaus-Robert},
+           giveni={K\bibinithyphendelim R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer Nature}%
+      }
+      \strng{namehash}{341d993b247c87792776bbde4307294e}
+      \strng{fullhash}{c7d29e58961350a826e01b818b038e8e}
+      \strng{bibnamehash}{c7d29e58961350a826e01b818b038e8e}
+      \strng{authorbibnamehash}{c7d29e58961350a826e01b818b038e8e}
+      \strng{authornamehash}{341d993b247c87792776bbde4307294e}
+      \strng{authorfullhash}{c7d29e58961350a826e01b818b038e8e}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Explainable AI: interpreting, explaining and visualizing deep learning}
+      \field{volume}{11700}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{adadi2018peeking}{article}{}
+      \name{author}{2}{}{%
+        {{hash=8a9ff04737c73b2b3a33aa683bf3fbce}{%
+           family={Adadi},
+           familyi={A\bibinitperiod},
+           given={Amina},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d9bcbdaf716d702fac9dc8cc5800ef30}{%
+           family={Berrada},
+           familyi={B\bibinitperiod},
+           given={Mohammed},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \strng{fullhash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \strng{bibnamehash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \strng{authorbibnamehash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \strng{authornamehash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \strng{authorfullhash}{020b8c17b7a31bebb298656b5ca70bc3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE access}
+      \field{title}{Peeking inside the black-box: a survey on explainable artificial intelligence (XAI)}
+      \field{volume}{6}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{52138\bibrangedash 52160}
+      \range{pages}{23}
+    \endentry
+    \entry{voigt2017eu}{book}{}
+      \name{author}{2}{}{%
+        {{hash=8aef9e0f23b70b1c39c75ca94410f5f6}{%
+           family={Voigt},
+           familyi={V\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=b7fa4a6f95513e4cabec221565f62c1d}{%
+           family={Von\bibnamedelimb dem\bibnamedelima Bussche},
+           familyi={V\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim B\bibinitperiod},
+           given={Axel},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \strng{fullhash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \strng{bibnamehash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \strng{authorbibnamehash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \strng{authornamehash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \strng{authorfullhash}{159dcbd2282de6ca7a4ee65a105525b0}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{A Practical Guide, 1st Ed., Cham: Springer International Publishing}
+      \field{number}{3152676}
+      \field{title}{The eu general data protection regulation (gdpr)}
+      \field{volume}{10}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{10\bibrangedash 5555}
+      \range{pages}{5546}
+    \endentry
+    \entry{ribeiro2016should}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=9203dc724f298030e81ba470feb309af}{%
+           family={Ribeiro},
+           familyi={R\bibinitperiod},
+           given={Marco\bibnamedelima Tulio},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=0b9694812f0dc77974d99bb875a76d48}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c9ab8ac486d7f85ac914b1a8e51e512b}{%
+           family={Guestrin},
+           familyi={G\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{fullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{bibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorbibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authornamehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{authorfullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining}
+      \field{title}{" Why should i trust you?" Explaining the predictions of any classifier}
+      \field{year}{2016}
+      \true{nocite}
+      \field{pages}{1135\bibrangedash 1144}
+      \range{pages}{10}
+    \endentry
+    \entry{molnar2020interpretable}{book}{}
+      \name{author}{1}{}{%
+        {{hash=1519de263bd388a2ce312e7171b96d0d}{%
+           family={Molnar},
+           familyi={M\bibinitperiod},
+           given={Christoph},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Lulu. com}%
+      }
+      \strng{namehash}{1519de263bd388a2ce312e7171b96d0d}
+      \strng{fullhash}{1519de263bd388a2ce312e7171b96d0d}
+      \strng{bibnamehash}{1519de263bd388a2ce312e7171b96d0d}
+      \strng{authorbibnamehash}{1519de263bd388a2ce312e7171b96d0d}
+      \strng{authornamehash}{1519de263bd388a2ce312e7171b96d0d}
+      \strng{authorfullhash}{1519de263bd388a2ce312e7171b96d0d}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Interpretable machine learning}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{gunning2017explainable}{report}{}
+      \name{author}{1}{}{%
+        {{hash=25d2cc74dc187d8b48d08bbdae1064da}{%
+           family={Gunning},
+           familyi={G\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Defense Advanced Research Projects Agency (DARPA)}%
+      }
+      \strng{namehash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \strng{fullhash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \strng{bibnamehash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \strng{authorbibnamehash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \strng{authornamehash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \strng{authorfullhash}{25d2cc74dc187d8b48d08bbdae1064da}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Explainable artificial intelligence (XAI)}
+      \field{type}{techreport}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
+    \entry{breiman2001random}{article}{}
+      \name{author}{1}{}{%
+        {{hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Machine learning}
+      \field{title}{Random forests}
+      \field{volume}{45}
+      \field{year}{2001}
+      \true{nocite}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+    \endentry
+    \entry{arya2019one}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=dfcb8ff506849663bde6f3888f91ddc5}{%
+           family={Arya},
+           familyi={A\bibinitperiod},
+           given={Vijay},
+           giveni={V\bibinitperiod}}}%
+        {{hash=23b0d06aa5dca6cbaea65590dcc3e89f}{%
+           family={Bellamy},
+           familyi={B\bibinitperiod},
+           given={Rachel\bibnamedelima KE},
+           giveni={R\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=daec437b50b9f8311081b5f018781ff7}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Pin-Yu},
+           giveni={P\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=a61042e5a590686165718f600a6d6505}{%
+           family={Dhurandhar},
+           familyi={D\bibinitperiod},
+           given={Amit},
+           giveni={A\bibinitperiod}}}%
+        {{hash=79965ab18066c72febb431453b9c5292}{%
+           family={Hind},
+           familyi={H\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4f727073680916dbc54fe6c3402119cd}{%
+           family={Hoffman},
+           familyi={H\bibinitperiod},
+           given={Samuel\bibnamedelima C},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=dcc9db054b5582c3f6461270ce7082f2}{%
+           family={Houde},
+           familyi={H\bibinitperiod},
+           given={Stephanie},
+           giveni={S\bibinitperiod}}}%
+        {{hash=49328c4b01cc4fc9689f408d98659792}{%
+           family={Liao},
+           familyi={L\bibinitperiod},
+           given={Q\bibnamedelima Vera},
+           giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=297dd824d829846eb208f54555d5b256}{%
+           family={Luss},
+           familyi={L\bibinitperiod},
+           given={Ronny},
+           giveni={R\bibinitperiod}}}%
+        {{hash=fb9f24b31ca081a09026ccb3d7919bb7}{%
+           family={Mojsilović},
+           familyi={M\bibinitperiod},
+           given={Aleksandra},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{9a56e24e1d86798a01ea7a3a2cf482e7}
+      \strng{fullhash}{ebbb8dad3e5520166d4278da4a2637a0}
+      \strng{bibnamehash}{9a56e24e1d86798a01ea7a3a2cf482e7}
+      \strng{authorbibnamehash}{9a56e24e1d86798a01ea7a3a2cf482e7}
+      \strng{authornamehash}{9a56e24e1d86798a01ea7a3a2cf482e7}
+      \strng{authorfullhash}{ebbb8dad3e5520166d4278da4a2637a0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1909.03012}
+      \field{title}{One explanation does not fit all: A toolkit and taxonomy of ai explainability techniques}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{caruana2015intelligible}{article}{}
+      \name{author}{6}{}{%
+        {{hash=599c5251d489b92dc7856277d56cb1a9}{%
+           family={Caruana},
+           familyi={C\bibinitperiod},
+           given={Rich},
+           giveni={R\bibinitperiod}}}%
+        {{hash=67f76e36e64df182b735da0440c35b84}{%
+           family={Lou},
+           familyi={L\bibinitperiod},
+           given={Yin},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=89173e109d33053942397c24c048f5c2}{%
+           family={Gehrke},
+           familyi={G\bibinitperiod},
+           given={Johannes},
+           giveni={J\bibinitperiod}}}%
+        {{hash=703e065f6602a496e08abb38d20c02d2}{%
+           family={Koch},
+           familyi={K\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod}}}%
+        {{hash=379e8db35785ea22547a6cad6cc6265c}{%
+           family={Sturm},
+           familyi={S\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod}}}%
+        {{hash=3be880e08d80db7febe6076f8af50f90}{%
+           family={Elhadad},
+           familyi={E\bibinitperiod},
+           given={Noemie},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{089af20c0e85c71235697709555dc96d}
+      \strng{fullhash}{5b15957286a84b00cf808e153a4fe128}
+      \strng{bibnamehash}{5b15957286a84b00cf808e153a4fe128}
+      \strng{authorbibnamehash}{5b15957286a84b00cf808e153a4fe128}
+      \strng{authornamehash}{089af20c0e85c71235697709555dc96d}
+      \strng{authorfullhash}{5b15957286a84b00cf808e153a4fe128}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 21th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining}
+      \field{title}{Intelligible models for health care: Predicting pneumonia risk and hospital 30-day readmission}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{1721\bibrangedash 1730}
+      \range{pages}{10}
+    \endentry
+    \entry{arrieta2020explainable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=94bf5c37ae25e1a4f902c67f8af0647b}{%
+           family={Arrieta},
+           familyi={A\bibinitperiod},
+           given={Alejandro\bibnamedelima Barredo},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=f2f49e7916926b46a6555cf86c18c919}{%
+           family={Díaz-Rodríguez},
+           familyi={D\bibinithyphendelim R\bibinitperiod},
+           given={Natalia},
+           giveni={N\bibinitperiod}}}%
+        {{hash=cad385a9bc804164f8a02ca66c24913e}{%
+           family={Del\bibnamedelima Ser},
+           familyi={D\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Javier},
+           giveni={J\bibinitperiod}}}%
+        {{hash=eee76618bbe2267980002ac15fc73c9b}{%
+           family={Bennetot},
+           familyi={B\bibinitperiod},
+           given={Adrien},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5d79f34727bcbbd23065a0c111485c1b}{%
+           family={Tabik},
+           familyi={T\bibinitperiod},
+           given={Siham},
+           giveni={S\bibinitperiod}}}%
+        {{hash=43d5191cbb4190664e6dad9d9b27505e}{%
+           family={Barbado},
+           familyi={B\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod}}}%
+        {{hash=1691f3ff4356c12149ac4f858ead7e04}{%
+           family={García},
+           familyi={G\bibinitperiod},
+           given={Salvador},
+           giveni={S\bibinitperiod}}}%
+        {{hash=fca9608c0877fec28cda4245d80fad9d}{%
+           family={Gil-López},
+           familyi={G\bibinithyphendelim L\bibinitperiod},
+           given={Sergio},
+           giveni={S\bibinitperiod}}}%
+        {{hash=381bf37312a71cebeee50fc633f67c46}{%
+           family={Molina},
+           familyi={M\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=4ff51a3504ff841d75fa3640a2842bff}{%
+           family={Benjamins},
+           familyi={B\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{8d645501efd3b19a683a4e9347e9604c}
+      \strng{fullhash}{f47fbe35649a7b2c8a65c95f4389af91}
+      \strng{bibnamehash}{8d645501efd3b19a683a4e9347e9604c}
+      \strng{authorbibnamehash}{8d645501efd3b19a683a4e9347e9604c}
+      \strng{authornamehash}{8d645501efd3b19a683a4e9347e9604c}
+      \strng{authorfullhash}{f47fbe35649a7b2c8a65c95f4389af91}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Fusion}
+      \field{title}{Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI}
+      \field{volume}{58}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{82\bibrangedash 115}
+      \range{pages}{34}
+    \endentry
+    \entry{adiadi2022towards}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=0ca5b9fe2a82afb192b3561a70a28673}{%
+           family={Adiadi},
+           familyi={A\bibinitperiod},
+           given={Akshatha},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \strng{fullhash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \strng{bibnamehash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \strng{authorbibnamehash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \strng{authornamehash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \strng{authorfullhash}{a26a88aeb6a34c951d3d9366c54a76c5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of King Saud University-Computer and Information Sciences}
+      \field{title}{Towards a robust and maintainable explainable AI: A survey}
+      \field{year}{2022}
+      \true{nocite}
+    \endentry
+    \entry{miller2019explanation}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c41411769fd972add78f7652d57a6afc}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{c41411769fd972add78f7652d57a6afc}
+      \strng{fullhash}{c41411769fd972add78f7652d57a6afc}
+      \strng{bibnamehash}{c41411769fd972add78f7652d57a6afc}
+      \strng{authorbibnamehash}{c41411769fd972add78f7652d57a6afc}
+      \strng{authornamehash}{c41411769fd972add78f7652d57a6afc}
+      \strng{authorfullhash}{c41411769fd972add78f7652d57a6afc}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Artificial Intelligence}
+      \field{title}{Explanation in artificial intelligence: Insights from the social sciences}
+      \field{volume}{267}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{1\bibrangedash 38}
+      \range{pages}{38}
+    \endentry
+    \entry{rudin2019stop}{article}{}
+      \name{author}{1}{}{%
+        {{hash=ed6b4fef67abb4c043b72d1843b36826}{%
+           family={Rudin},
+           familyi={R\bibinitperiod},
+           given={Cynthia},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group}%
+      }
+      \strng{namehash}{ed6b4fef67abb4c043b72d1843b36826}
+      \strng{fullhash}{ed6b4fef67abb4c043b72d1843b36826}
+      \strng{bibnamehash}{ed6b4fef67abb4c043b72d1843b36826}
+      \strng{authorbibnamehash}{ed6b4fef67abb4c043b72d1843b36826}
+      \strng{authornamehash}{ed6b4fef67abb4c043b72d1843b36826}
+      \strng{authorfullhash}{ed6b4fef67abb4c043b72d1843b36826}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Machine Intelligence}
+      \field{number}{5}
+      \field{title}{Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead}
+      \field{volume}{1}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{206\bibrangedash 215}
+      \range{pages}{10}
+    \endentry
+    \entry{mittelstadt2019explaining}{article}{}
+      \name{author}{3}{}{%
+        {{hash=679ae40882b0f242219bac2316e5b296}{%
+           family={Mittelstadt},
+           familyi={M\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=c40407f768dd3e8b296a11750ad77f41}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=59ac5c27b9899cd85e028b00eb90b236}{%
+           family={Wachter},
+           familyi={W\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{0ad1ebab43287e6b9836d80a91921ce2}
+      \strng{fullhash}{2b64b6d2a6ac69b57871c8a4d50454d2}
+      \strng{bibnamehash}{2b64b6d2a6ac69b57871c8a4d50454d2}
+      \strng{authorbibnamehash}{2b64b6d2a6ac69b57871c8a4d50454d2}
+      \strng{authornamehash}{0ad1ebab43287e6b9836d80a91921ce2}
+      \strng{authorfullhash}{2b64b6d2a6ac69b57871c8a4d50454d2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the conference on fairness, accountability, and transparency}
+      \field{title}{Explaining explanations in AI}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{279\bibrangedash 288}
+      \range{pages}{10}
+    \endentry
+    \entry{wachter2017counterfactual}{article}{}
+      \name{author}{3}{}{%
+        {{hash=59ac5c27b9899cd85e028b00eb90b236}{%
+           family={Wachter},
+           familyi={W\bibinitperiod},
+           given={Sandra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=679ae40882b0f242219bac2316e5b296}{%
+           family={Mittelstadt},
+           familyi={M\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+        {{hash=c40407f768dd3e8b296a11750ad77f41}{%
+           family={Russell},
+           familyi={R\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {HeinOnline}%
+      }
+      \strng{namehash}{a3284a24f007233fcdc5a68b03f8bbf1}
+      \strng{fullhash}{584603fb415d7e6a18195803c5ad6676}
+      \strng{bibnamehash}{584603fb415d7e6a18195803c5ad6676}
+      \strng{authorbibnamehash}{584603fb415d7e6a18195803c5ad6676}
+      \strng{authornamehash}{a3284a24f007233fcdc5a68b03f8bbf1}
+      \strng{authorfullhash}{584603fb415d7e6a18195803c5ad6676}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Harv. JL \& Tech.}
+      \field{title}{Counterfactual explanations without opening the black box: Automated decisions and the GDPR}
+      \field{volume}{31}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{841}
+      \range{pages}{1}
+    \endentry
+    \entry{verma2020counterfactual}{article}{}
+      \name{author}{3}{}{%
+        {{hash=83905e77def6a8cd568f21d89ce43fc8}{%
+           family={Verma},
+           familyi={V\bibinitperiod},
+           given={Sahil},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1265ef58147154a2f76127b19ba0730b}{%
+           family={Dickerson},
+           familyi={D\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7eae98ce7d2d28b55faa893f74408203}{%
+           family={Hines},
+           familyi={H\bibinitperiod},
+           given={Keegan},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{d05f7a56d435e8455ce8e14260ffd466}
+      \strng{fullhash}{abf93087367283464347c82e7836d2fe}
+      \strng{bibnamehash}{abf93087367283464347c82e7836d2fe}
+      \strng{authorbibnamehash}{abf93087367283464347c82e7836d2fe}
+      \strng{authornamehash}{d05f7a56d435e8455ce8e14260ffd466}
+      \strng{authorfullhash}{abf93087367283464347c82e7836d2fe}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2010.10596}
+      \field{title}{Counterfactual explanations for machine learning: A review}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{advani2024right}{article}{}
+      \name{author}{2}{}{%
+        {{hash=7858c7df08c205ab513e3726c93c48ae}{%
+           family={Advani},
+           familyi={A\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6a284193ef5032cb4d38f1103c4006ed}{%
+           family={Mehta},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \strng{fullhash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \strng{bibnamehash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \strng{authorbibnamehash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \strng{authornamehash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \strng{authorfullhash}{1a31c6ab61e0db09f02dd95daa349ee6}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Law and AI}
+      \field{title}{The Right to Explanation: Navigating the GDPR and the EU AI Act}
+      \field{year}{2024}
+      \true{nocite}
+    \endentry
+    \entry{nist2023airf}{article}{}
+      \name{author}{1}{}{%
+        {{hash=a44b6b00e5eebd7494e1fd00658685e2}{%
+           family={NIST},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{fullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{bibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorbibnamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authornamehash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \strng{authorfullhash}{a44b6b00e5eebd7494e1fd00658685e2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{National Institute of Standards and Technology}
+      \field{title}{Artificial Intelligence Risk Management Framework (AI RMF 1.0)}
+      \field{year}{2023}
+      \true{nocite}
+    \endentry
+    \entry{lundberg2017unified}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=2a1075150e1e1dad8127b019f7ca9031}{%
+           family={Lundberg},
+           familyi={L\bibinitperiod},
+           given={Scott\bibnamedelima M},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=ee964079d93879aaef2382a5fff343d3}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Su-In},
+           giveni={S\bibinithyphendelim I\bibinitperiod}}}%
+      }
+      \strng{namehash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \strng{fullhash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \strng{bibnamehash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \strng{authorbibnamehash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \strng{authornamehash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \strng{authorfullhash}{9cd6e49767b1dfa9f5df9a46216a8739}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in neural information processing systems}
+      \field{title}{A unified approach to interpreting model predictions}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{4765\bibrangedash 4774}
+      \range{pages}{10}
+    \endentry
+    \entry{ribeiro2018anchors}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=9203dc724f298030e81ba470feb309af}{%
+           family={Ribeiro},
+           familyi={R\bibinitperiod},
+           given={Marco\bibnamedelima Tulio},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=0b9694812f0dc77974d99bb875a76d48}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c9ab8ac486d7f85ac914b1a8e51e512b}{%
+           family={Guestrin},
+           familyi={G\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{fullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{bibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorbibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authornamehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{authorfullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the AAAI conference on artificial intelligence}
+      \field{number}{1}
+      \field{title}{Anchors: High-precision model-agnostic explanations}
+      \field{volume}{32}
+      \field{year}{2018}
+      \true{nocite}
+    \endentry
+    \entry{such2020generative}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=d63ea89beaec44461e62a45c45eb2d8e}{%
+           family={Such},
+           familyi={S\bibinitperiod},
+           given={Felipe\bibnamedelima Petroski},
+           giveni={F\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=f3b9c9f26d0a6f42c13be4baf0a5ab3c}{%
+           family={Rawal},
+           familyi={R\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5367165912539f2cda5ace6976c571c1}{%
+           family={Lehman},
+           familyi={L\bibinitperiod},
+           given={Joel},
+           giveni={J\bibinitperiod}}}%
+        {{hash=cd20c341249f4e0cd9cb16431e439823}{%
+           family={Stanley},
+           familyi={S\bibinitperiod},
+           given={Kenneth\bibnamedelima O},
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=ec864655608cdb84e55422b0797b6419}{%
+           family={Clune},
+           familyi={C\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {PMLR}%
+      }
+      \strng{namehash}{eb1f89d3f0e348b7f94da78da5aa5965}
+      \strng{fullhash}{679e1055230dd92edb82428e2f7ad11f}
+      \strng{bibnamehash}{679e1055230dd92edb82428e2f7ad11f}
+      \strng{authorbibnamehash}{679e1055230dd92edb82428e2f7ad11f}
+      \strng{authornamehash}{eb1f89d3f0e348b7f94da78da5aa5965}
+      \strng{authorfullhash}{679e1055230dd92edb82428e2f7ad11f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Machine Learning}
+      \field{title}{Generative teaching networks: Accelerating neural architecture search by learning to generate training data}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{9206\bibrangedash 9216}
+      \range{pages}{11}
+    \endentry
+    \entry{zhou2021evaluating}{article}{}
+      \name{author}{4}{}{%
+        {{hash=e3c7f7e768303db9125c96c6f4716c23}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Jianxuan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=70e6025cfd77238fa3f1546b4f50b732}{%
+           family={Gandomi},
+           familyi={G\bibinitperiod},
+           given={Amir\bibnamedelima H},
+           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=76d2a0c3861b383bfabec56e48139137}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Feng},
+           giveni={F\bibinitperiod}}}%
+        {{hash=3f4842b3f24d20f809775dbf780810ab}{%
+           family={Holzinger},
+           familyi={H\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{6df446321200e8505942eadc71fe6411}
+      \strng{fullhash}{e6dd0dda3423aebf54cdbb1ad241b123}
+      \strng{bibnamehash}{e6dd0dda3423aebf54cdbb1ad241b123}
+      \strng{authorbibnamehash}{e6dd0dda3423aebf54cdbb1ad241b123}
+      \strng{authornamehash}{6df446321200e8505942eadc71fe6411}
+      \strng{authorfullhash}{e6dd0dda3423aebf54cdbb1ad241b123}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Biomedical Informatics}
+      \field{title}{Evaluating explainability and interpretability of machine learning in medical informatics}
+      \field{volume}{118}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{103774}
+      \range{pages}{1}
+    \endentry
+    \entry{bhatt2020explainable}{inproceedings}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{7}{}{%
+        {{hash=5e38e6efe7e6bbf61f011d82fe32bed5}{%
+           family={Bhatt},
+           familyi={B\bibinitperiod},
+           given={Umang},
+           giveni={U\bibinitperiod}}}%
+        {{hash=48d32ec69131f4f003d8fc0b1c588168}{%
+           family={Xiang},
+           familyi={X\bibinitperiod},
+           given={Alice},
+           giveni={A\bibinitperiod}}}%
+        {{hash=2ebc97c1eab4d7f7cc603b0a80ad4c33}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Shubham},
+           giveni={S\bibinitperiod}}}%
+        {{hash=89be134d6b955c508c4267860047bdd9}{%
+           family={Weller},
+           familyi={W\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e2074c4792db48a86d697d9913a86c06}{%
+           family={Krauss},
+           familyi={K\bibinitperiod},
+           given={Ankur},
+           giveni={A\bibinitperiod}}}%
+        {{hash=1336523c5d5ee40c9008a8d0abebd21b}{%
+           family={Jia},
+           familyi={J\bibinitperiod},
+           given={Hoameng},
+           giveni={H\bibinitperiod}}}%
+        {{hash=99de043f12e04927cab914cf6a623177}{%
+           family={Ghosh},
+           familyi={G\bibinitperiod},
+           given={Vipin},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{71d3e02c2a464c74387aeeac835dc046}
+      \strng{fullhash}{780561c9a8c3d16c68086ae3ff2acc0e}
+      \strng{bibnamehash}{71d3e02c2a464c74387aeeac835dc046}
+      \strng{authorbibnamehash}{71d3e02c2a464c74387aeeac835dc046}
+      \strng{authornamehash}{71d3e02c2a464c74387aeeac835dc046}
+      \strng{authorfullhash}{780561c9a8c3d16c68086ae3ff2acc0e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2020 conference on fairness, accountability, and transparency}
+      \field{title}{Explainable machine learning in deployment}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{648\bibrangedash 657}
+      \range{pages}{10}
+    \endentry
+    \entry{lundberg2018explainable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=2a1075150e1e1dad8127b019f7ca9031}{%
+           family={Lundberg},
+           familyi={L\bibinitperiod},
+           given={Scott\bibnamedelima M},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=0e0a40efd36e7c981cbdcf5a76318b2d}{%
+           family={Nair},
+           familyi={N\bibinitperiod},
+           given={Bala},
+           giveni={B\bibinitperiod}}}%
+        {{hash=bf3ecac8d166b57305fa6d096616c733}{%
+           family={Vavilala},
+           familyi={V\bibinitperiod},
+           given={Monica\bibnamedelima S},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=b69c38817a955e02a27fc484ad495ab2}{%
+           family={Horibe},
+           familyi={H\bibinitperiod},
+           given={Mayumi},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2c6430527523143fd38e43fdaa428f25}{%
+           family={Eisses},
+           familyi={E\bibinitperiod},
+           given={Michael\bibnamedelima J},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=59e9b656d00cc56d7a34f5ee04766a72}{%
+           family={Adams},
+           familyi={A\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod}}}%
+        {{hash=3b9e673e8c3b10082968e998b455d637}{%
+           family={Liston},
+           familyi={L\bibinitperiod},
+           given={David\bibnamedelima E},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=3779296e6bf8f13cec16d8d4baae9564}{%
+           family={Low},
+           familyi={L\bibinitperiod},
+           given={Daniel\bibnamedelima King-Wai},
+           giveni={D\bibinitperiod\bibinitdelim K\bibinithyphendelim W\bibinitperiod}}}%
+        {{hash=44dffbe85c672aa76bbab0f8f2dc8746}{%
+           family={Newman},
+           familyi={N\bibinitperiod},
+           given={Shu-Fang},
+           giveni={S\bibinithyphendelim F\bibinitperiod}}}%
+        {{hash=2b12ae96bd75c55241f250760029a643}{%
+           family={Roesel},
+           familyi={R\bibinitperiod},
+           given={Jerry},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Publishing Group}%
+      }
+      \strng{namehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{fullhash}{eff13399e4ee6f238fa11591d8d9ad31}
+      \strng{bibnamehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{authorbibnamehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{authornamehash}{124aa89bcc8192d83101f57dbcd1b58c}
+      \strng{authorfullhash}{eff13399e4ee6f238fa11591d8d9ad31}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Biomedical Engineering}
+      \field{number}{10}
+      \field{title}{Explainable machine-learning predictions for the prevention of hypoxaemia during surgery}
+      \field{volume}{2}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{749\bibrangedash 760}
+      \range{pages}{12}
+    \endentry
+    \entry{ahmad2018interpretable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=bd17cac13c674d821dda82c4390a5119}{%
+           family={Ahmad},
+           familyi={A\bibinitperiod},
+           given={Muhammad\bibnamedelima Aurangzeb},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=41a24e0042d38ca9d4f23b50cc178eb0}{%
+           family={Eckert},
+           familyi={E\bibinitperiod},
+           given={Carly},
+           giveni={C\bibinitperiod}}}%
+        {{hash=9a18985a5c8b8be23d0ec9de0a3c87b9}{%
+           family={Tancik},
+           familyi={T\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{7c535194f9bfd81c2de04357a4ce52a8}
+      \strng{fullhash}{4e2b15aa3f455e5c2618fc065eb93369}
+      \strng{bibnamehash}{4e2b15aa3f455e5c2618fc065eb93369}
+      \strng{authorbibnamehash}{4e2b15aa3f455e5c2618fc065eb93369}
+      \strng{authornamehash}{7c535194f9bfd81c2de04357a4ce52a8}
+      \strng{authorfullhash}{4e2b15aa3f455e5c2618fc065eb93369}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Intelligent Systems}
+      \field{number}{6}
+      \field{title}{Interpretable machine learning in healthcare}
+      \field{volume}{33}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{92\bibrangedash 97}
+      \range{pages}{6}
+    \endentry
+    \entry{kim2018interpretability}{inproceedings}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{6}{}{%
+        {{hash=a11a6718c039f3e3f3f31167e5094c10}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Been},
+           giveni={B\bibinitperiod}}}%
+        {{hash=c66133f96104e3c0dcd2f73e11469ab0}{%
+           family={Wattenberg},
+           familyi={W\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4f550339f0337905aa634f39e1ba4833}{%
+           family={Gilmer},
+           familyi={G\bibinitperiod},
+           given={Justin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=95f6373f7306710a35e2ae8d50a08384}{%
+           family={Sayres},
+           familyi={S\bibinitperiod},
+           given={Carrie},
+           giveni={C\bibinitperiod}}}%
+        {{hash=bc92adb6a9e934fc033677faae7adffb}{%
+           family={Talbot},
+           familyi={T\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=837b57a7db5c866345f4fa9737bc37ad}{%
+           family={Grundland},
+           familyi={G\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{754b02892648bfc2c99a6c9e7bdfc2dc}
+      \strng{fullhash}{16646903ab95bac86b30fadc6a186fbf}
+      \strng{bibnamehash}{16646903ab95bac86b30fadc6a186fbf}
+      \strng{authorbibnamehash}{16646903ab95bac86b30fadc6a186fbf}
+      \strng{authornamehash}{754b02892648bfc2c99a6c9e7bdfc2dc}
+      \strng{authorfullhash}{16646903ab95bac86b30fadc6a186fbf}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Machine Learning}
+      \field{title}{Interpretability beyond feature attribution: Quantitative testing with concept activation vectors (TCAV)}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{2668\bibrangedash 2677}
+      \range{pages}{10}
+    \endentry
+    \entry{shrikumar2017learning}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=ed7f55b2e1b04287f942c0e01ee7d521}{%
+           family={Shrikumar},
+           familyi={S\bibinitperiod},
+           given={Avanti},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0e54025af2a1956196f0c9cff1997fc6}{%
+           family={Greenside},
+           familyi={G\bibinitperiod},
+           given={Peyton},
+           giveni={P\bibinitperiod}}}%
+        {{hash=90c89a3bd50a98c5cf297a3ca7939696}{%
+           family={Kundaje},
+           familyi={K\bibinitperiod},
+           given={Anshul},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{20ea356a06ba622b1b193b14e5eed729}
+      \strng{fullhash}{4b297fb17a203bd54964d8dc30722046}
+      \strng{bibnamehash}{4b297fb17a203bd54964d8dc30722046}
+      \strng{authorbibnamehash}{4b297fb17a203bd54964d8dc30722046}
+      \strng{authornamehash}{20ea356a06ba622b1b193b14e5eed729}
+      \strng{authorfullhash}{4b297fb17a203bd54964d8dc30722046}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Machine Learning}
+      \field{title}{Learning important features through propagating activation differences}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{3145\bibrangedash 3153}
+      \range{pages}{9}
+    \endentry
+    \entry{selvaraju2017grad}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{hash=2bb65ae1ae492d8a5f0410b495e608cf}{%
+           family={Selvaraju},
+           familyi={S\bibinitperiod},
+           given={Ramprasaath\bibnamedelima R},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=615d55ccf6f32ec74ad65001e3a4ebbb}{%
+           family={Cogswell},
+           familyi={C\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=95fdc805087b8b7c1bb60f09d4ee2641}{%
+           family={Das},
+           familyi={D\bibinitperiod},
+           given={Abhishek},
+           giveni={A\bibinitperiod}}}%
+        {{hash=485265d172ca1779fa9691a5b6091cc8}{%
+           family={Vedantam},
+           familyi={V\bibinitperiod},
+           given={Ramakrishna},
+           giveni={R\bibinitperiod}}}%
+        {{hash=d0ab7a4601951a0c59352f1dcb531afb}{%
+           family={Parikh},
+           familyi={P\bibinitperiod},
+           given={Devi},
+           giveni={D\bibinitperiod}}}%
+        {{hash=d0a408119272ca1bd49b625e3b927d05}{%
+           family={Batra},
+           familyi={B\bibinitperiod},
+           given={Dhruv},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{44b36a9d8aed667d91631e9717a56509}
+      \strng{fullhash}{aa15df90de6a99f6dc73b935fda62089}
+      \strng{bibnamehash}{aa15df90de6a99f6dc73b935fda62089}
+      \strng{authorbibnamehash}{aa15df90de6a99f6dc73b935fda62089}
+      \strng{authornamehash}{44b36a9d8aed667d91631e9717a56509}
+      \strng{authorfullhash}{aa15df90de6a99f6dc73b935fda62089}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE international conference on computer vision}
+      \field{title}{Grad-cam: Visual explanations from deep networks via gradient-based localization}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{618\bibrangedash 626}
+      \range{pages}{9}
+    \endentry
+    \entry{smilkov2017smoothgrad}{article}{}
+      \name{author}{5}{}{%
+        {{hash=bb2e0dfdbba1fad9c1db3218456c7bd8}{%
+           family={Smilkov},
+           familyi={S\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=5c0ee071be7a674fd0ba1c27bac436aa}{%
+           family={Thorat},
+           familyi={T\bibinitperiod},
+           given={Nikhil},
+           giveni={N\bibinitperiod}}}%
+        {{hash=a11a6718c039f3e3f3f31167e5094c10}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Been},
+           giveni={B\bibinitperiod}}}%
+        {{hash=7fd60cad5301e91d54be24e6d15594a8}{%
+           family={Viégas},
+           familyi={V\bibinitperiod},
+           given={Fernanda},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c66133f96104e3c0dcd2f73e11469ab0}{%
+           family={Wattenberg},
+           familyi={W\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3c90d6fb0fc2ecafcacd866602dbfffe}
+      \strng{fullhash}{922a084c7407ef61ffdc4e978e405268}
+      \strng{bibnamehash}{922a084c7407ef61ffdc4e978e405268}
+      \strng{authorbibnamehash}{922a084c7407ef61ffdc4e978e405268}
+      \strng{authornamehash}{3c90d6fb0fc2ecafcacd866602dbfffe}
+      \strng{authorfullhash}{922a084c7407ef61ffdc4e978e405268}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1706.03825}
+      \field{title}{Smoothgrad: removing noise by adding noise}
+      \field{year}{2017}
+      \true{nocite}
+    \endentry
+    \entry{sundararajan2017axiom}{article}{}
+      \name{author}{3}{}{%
+        {{hash=3f6ba1bd9765787e3ba110f061162d7c}{%
+           family={Sundararajan},
+           familyi={S\bibinitperiod},
+           given={Mukund},
+           giveni={M\bibinitperiod}}}%
+        {{hash=5f28201da8e96ae3f9aa7adc9226783c}{%
+           family={Taly},
+           familyi={T\bibinitperiod},
+           given={Ankur},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8149779d3dadb5bd0565f064daca2a68}{%
+           family={Yan},
+           familyi={Y\bibinitperiod},
+           given={Qiqi},
+           giveni={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{39d9d434ea7b03d8a18239b4207e84a0}
+      \strng{fullhash}{cfa971fb443a5de12f00ef01d3107382}
+      \strng{bibnamehash}{cfa971fb443a5de12f00ef01d3107382}
+      \strng{authorbibnamehash}{cfa971fb443a5de12f00ef01d3107382}
+      \strng{authornamehash}{39d9d434ea7b03d8a18239b4207e84a0}
+      \strng{authorfullhash}{cfa971fb443a5de12f00ef01d3107382}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Conference on Machine Learning}
+      \field{title}{Axiomatic attribution for deep networks}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{3319\bibrangedash 3328}
+      \range{pages}{10}
+    \endentry
+    \entry{bach2015pixel}{article}{}
+      \name{author}{6}{}{%
+        {{hash=8295a9e73c42cad599c45a2cec0c6d27}{%
+           family={Bach},
+           familyi={B\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod}}}%
+        {{hash=d122a2a87d21da4007f460564975e967}{%
+           family={Binder},
+           familyi={B\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e0889b25b37f68a2d73747dc5dfcb8a0}{%
+           family={Montavon},
+           familyi={M\bibinitperiod},
+           given={Grégoire},
+           giveni={G\bibinitperiod}}}%
+        {{hash=cbac16af17fd4a388467bf85b707de24}{%
+           family={Klauschen},
+           familyi={K\bibinitperiod},
+           given={Frederick},
+           giveni={F\bibinitperiod}}}%
+        {{hash=9f1b6144a45b1967e989e74552e37ada}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Klaus-Robert},
+           giveni={K\bibinithyphendelim R\bibinitperiod}}}%
+        {{hash=7f49b6382ab4ca917a2aa2249f875f79}{%
+           family={Samek},
+           familyi={S\bibinitperiod},
+           given={Wojciech},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Public Library of Science}%
+      }
+      \strng{namehash}{e54f9799fd08ceb06062346ab39063d7}
+      \strng{fullhash}{5ee3866a5cd207d0c7f8d8e4b0ef8904}
+      \strng{bibnamehash}{5ee3866a5cd207d0c7f8d8e4b0ef8904}
+      \strng{authorbibnamehash}{5ee3866a5cd207d0c7f8d8e4b0ef8904}
+      \strng{authornamehash}{e54f9799fd08ceb06062346ab39063d7}
+      \strng{authorfullhash}{5ee3866a5cd207d0c7f8d8e4b0ef8904}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PLoS one}
+      \field{number}{7}
+      \field{title}{On pixel-wise explanations for non-linear classifier decisions by layer-wise relevance propagation}
+      \field{volume}{10}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{e0130140}
+      \range{pages}{-1}
+    \endentry
+    \entry{montavon2018methods}{article}{}
+      \name{author}{3}{}{%
+        {{hash=e0889b25b37f68a2d73747dc5dfcb8a0}{%
+           family={Montavon},
+           familyi={M\bibinitperiod},
+           given={Grégoire},
+           giveni={G\bibinitperiod}}}%
+        {{hash=7f49b6382ab4ca917a2aa2249f875f79}{%
+           family={Samek},
+           familyi={S\bibinitperiod},
+           given={Wojciech},
+           giveni={W\bibinitperiod}}}%
+        {{hash=9f1b6144a45b1967e989e74552e37ada}{%
+           family={Müller},
+           familyi={M\bibinitperiod},
+           given={Klaus-Robert},
+           giveni={K\bibinithyphendelim R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{0e9835294203df396bc6021a5d0308c5}
+      \strng{fullhash}{033c4de53c065bf497c87531cc4e9e31}
+      \strng{bibnamehash}{033c4de53c065bf497c87531cc4e9e31}
+      \strng{authorbibnamehash}{033c4de53c065bf497c87531cc4e9e31}
+      \strng{authornamehash}{0e9835294203df396bc6021a5d0308c5}
+      \strng{authorfullhash}{033c4de53c065bf497c87531cc4e9e31}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Digital Signal Processing}
+      \field{title}{Methods for interpreting and understanding deep neural networks}
+      \field{volume}{73}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{1\bibrangedash 15}
+      \range{pages}{15}
+    \endentry
+    \entry{tjoa2020survey}{article}{}
+      \name{author}{2}{}{%
+        {{hash=ffeb5934994bf56981606ed0f6597064}{%
+           family={Tjoa},
+           familyi={T\bibinitperiod},
+           given={Jerome},
+           giveni={J\bibinitperiod}}}%
+        {{hash=906cecbbab6ab1d858feb039a4ebbdcd}{%
+           family={Guan},
+           familyi={G\bibinitperiod},
+           given={Cuntai},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{f59fbd0075c2aa446679fdbf185e7431}
+      \strng{fullhash}{f59fbd0075c2aa446679fdbf185e7431}
+      \strng{bibnamehash}{f59fbd0075c2aa446679fdbf185e7431}
+      \strng{authorbibnamehash}{f59fbd0075c2aa446679fdbf185e7431}
+      \strng{authornamehash}{f59fbd0075c2aa446679fdbf185e7431}
+      \strng{authorfullhash}{f59fbd0075c2aa446679fdbf185e7431}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2007.12304}
+      \field{title}{A survey on explainable artificial intelligence (xai) on medical image analysis}
+      \field{year}{2020}
+      \true{nocite}
+    \endentry
+    \entry{sahakyan2021explainable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=13283e339ea77e842b1c17ed588c2c8e}{%
+           family={Sahakyan},
+           familyi={S\bibinitperiod},
+           given={Arsen},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{780bac51954d39394e29596f9844e697}
+      \strng{fullhash}{780bac51954d39394e29596f9844e697}
+      \strng{bibnamehash}{780bac51954d39394e29596f9844e697}
+      \strng{authorbibnamehash}{780bac51954d39394e29596f9844e697}
+      \strng{authornamehash}{780bac51954d39394e29596f9844e697}
+      \strng{authorfullhash}{780bac51954d39394e29596f9844e697}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Information Security and Applications}
+      \field{title}{Explainable phishing detection with gradient boosting and SHAP}
+      \field{year}{2021}
+      \true{nocite}
+    \endentry
+    \entry{basheer2021xai}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=b481297b80b8746d993cc349385502cc}{%
+           family={Basheer},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{c2e5ffdf0859af3a79c657114a156831}
+      \strng{fullhash}{c2e5ffdf0859af3a79c657114a156831}
+      \strng{bibnamehash}{c2e5ffdf0859af3a79c657114a156831}
+      \strng{authorbibnamehash}{c2e5ffdf0859af3a79c657114a156831}
+      \strng{authornamehash}{c2e5ffdf0859af3a79c657114a156831}
+      \strng{authorfullhash}{c2e5ffdf0859af3a79c657114a156831}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Healthcare Management}
+      \field{title}{XAI for heart disease prediction: A comparative study}
+      \field{year}{2021}
+      \true{nocite}
+    \endentry
+    \entry{chen2018learning}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=291ed28177448fbfc40e8e23e2bbb75f}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jianbo},
+           giveni={J\bibinitperiod}}}%
+        {{hash=da5283630e781fb48ecf4859f54bca52}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Le},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7eb03239453694f59946ad6008e9f0ab}{%
+           family={Wainwright},
+           familyi={W\bibinitperiod},
+           given={Martin\bibnamedelima J},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=8a36116840c7ee55901618c95fd08a58}{%
+           family={Jordan},
+           familyi={J\bibinitperiod},
+           given={Michael\bibnamedelima I},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+      }
+      \strng{namehash}{8a32a25023b2a69f78b1a44ce9bed01d}
+      \strng{fullhash}{cdd6130a9522ed33179e9568c08846d0}
+      \strng{bibnamehash}{cdd6130a9522ed33179e9568c08846d0}
+      \strng{authorbibnamehash}{cdd6130a9522ed33179e9568c08846d0}
+      \strng{authornamehash}{8a32a25023b2a69f78b1a44ce9bed01d}
+      \strng{authorfullhash}{cdd6130a9522ed33179e9568c08846d0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Machine Learning}
+      \field{title}{Learning to explain: An information-theoretic perspective on model interpretation}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{883\bibrangedash 892}
+      \range{pages}{10}
+    \endentry
+    \entry{kaur2020interpreting}{article}{}
+      \name{author}{6}{}{%
+        {{hash=95d8abab9ae37b79c0e7d6975ea0a952}{%
+           family={Kaur},
+           familyi={K\bibinitperiod},
+           given={Harmanpreet},
+           giveni={H\bibinitperiod}}}%
+        {{hash=689f6367be4908c45b32999c3f3f070f}{%
+           family={Nori},
+           familyi={N\bibinitperiod},
+           given={Harsha},
+           giveni={H\bibinitperiod}}}%
+        {{hash=7f4ba028ec6fce8608025ae5eeb4348f}{%
+           family={Jenkins},
+           familyi={J\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod}}}%
+        {{hash=599c5251d489b92dc7856277d56cb1a9}{%
+           family={Caruana},
+           familyi={C\bibinitperiod},
+           given={Rich},
+           giveni={R\bibinitperiod}}}%
+        {{hash=db345367734bd532af652711d02f6234}{%
+           family={Wallach},
+           familyi={W\bibinitperiod},
+           given={Hanna},
+           giveni={H\bibinitperiod}}}%
+        {{hash=f4595d5e550dd0d70fe2fdb17b504114}{%
+           family={Wortman\bibnamedelima Vaughan},
+           familyi={W\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{286eaa0e7a04c75e0f026ca78d0850df}
+      \strng{fullhash}{22d21f86194eacd84c0e411c4355f49c}
+      \strng{bibnamehash}{22d21f86194eacd84c0e411c4355f49c}
+      \strng{authorbibnamehash}{22d21f86194eacd84c0e411c4355f49c}
+      \strng{authornamehash}{286eaa0e7a04c75e0f026ca78d0850df}
+      \strng{authorfullhash}{22d21f86194eacd84c0e411c4355f49c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems}
+      \field{title}{Interpreting interpretability: understanding data scientists' use of interpretability tools for machine learning}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{1\bibrangedash 14}
+      \range{pages}{14}
+    \endentry
+    \entry{vig2019visualizing}{article}{}
+      \name{author}{1}{}{%
+        {{hash=bb7db97ed791e515c4b1e12e022b0993}{%
+           family={Vig},
+           familyi={V\bibinitperiod},
+           given={Jesse},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{bb7db97ed791e515c4b1e12e022b0993}
+      \strng{fullhash}{bb7db97ed791e515c4b1e12e022b0993}
+      \strng{bibnamehash}{bb7db97ed791e515c4b1e12e022b0993}
+      \strng{authorbibnamehash}{bb7db97ed791e515c4b1e12e022b0993}
+      \strng{authornamehash}{bb7db97ed791e515c4b1e12e022b0993}
+      \strng{authorfullhash}{bb7db97ed791e515c4b1e12e022b0993}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:1906.05714}
+      \field{title}{A multiscale visualization of attention in the transformer model}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{lamy2019explainable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=7530ea28c8c55be007e3d8b302121304}{%
+           family={Lamy},
+           familyi={L\bibinitperiod},
+           given={Jean-Baptiste},
+           giveni={J\bibinithyphendelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{fdca89590c5cc6cd71dc480715737bbe}
+      \strng{fullhash}{fdca89590c5cc6cd71dc480715737bbe}
+      \strng{bibnamehash}{fdca89590c5cc6cd71dc480715737bbe}
+      \strng{authorbibnamehash}{fdca89590c5cc6cd71dc480715737bbe}
+      \strng{authornamehash}{fdca89590c5cc6cd71dc480715737bbe}
+      \strng{authorfullhash}{fdca89590c5cc6cd71dc480715737bbe}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Artificial Intelligence in Medicine}
+      \field{title}{Explainable AI for clinical decision-making: A case study in breast cancer}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+    \entry{zech2018variable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=f126ef7e15f6e02f2226acc7927794a1}{%
+           family={Zech},
+           familyi={Z\bibinitperiod},
+           given={John\bibnamedelima R},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{32fe18d4e25c21ad586ce81710496927}
+      \strng{fullhash}{32fe18d4e25c21ad586ce81710496927}
+      \strng{bibnamehash}{32fe18d4e25c21ad586ce81710496927}
+      \strng{authorbibnamehash}{32fe18d4e25c21ad586ce81710496927}
+      \strng{authornamehash}{32fe18d4e25c21ad586ce81710496927}
+      \strng{authorfullhash}{32fe18d4e25c21ad586ce81710496927}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PLoS medicine}
+      \field{title}{Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: a cross-sectional study}
+      \field{year}{2018}
+      \true{nocite}
+    \endentry
+    \entry{dabkowski2017real}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=74cc76df6cb24c1cbd71aee2c7442226}{%
+           family={Dabkowski},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=d4f394bd4030e20e7b1399e0abe7dc6a}{%
+           family={Gal},
+           familyi={G\bibinitperiod},
+           given={Yarin},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \strng{fullhash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \strng{bibnamehash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \strng{authorbibnamehash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \strng{authornamehash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \strng{authorfullhash}{7b6bb3f4ffbbdf0248bb8b93dc84e11e}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in neural information processing systems}
+      \field{title}{Real time image saliency for black box classifiers}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{6967\bibrangedash 6976}
+      \range{pages}{10}
+    \endentry
+    \entry{gade2019explainable}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=d57a1d97df5df618ed76faa3e1d6a7bc}{%
+           family={Gade},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \strng{fullhash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \strng{bibnamehash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \strng{authorbibnamehash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \strng{authornamehash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \strng{authorfullhash}{8b011d2b2b0d5b70c70d52d2a825095a}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{title}{Explainable AI in cybersecurity: A survey}
+      \field{year}{2019}
+      \true{nocite}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

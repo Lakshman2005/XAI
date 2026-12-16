@@ -1,0 +1,196 @@
+\documentclass[11pt,a4paper]{extreport}
+
+% Packages
+\usepackage[left=1.3in, right=1.0in, top=1.0in, bottom=1.0in]{geometry}
+\usepackage{fontspec} % Required for Verdana (Compile with XeLaTeX)
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{lipsum}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning, arrows.meta, calc}
+\usepackage[style=ieee, backend=biber, defernumbers=true]{biblatex}
+\addbibresource{references.bib}
+\usepackage[titles]{tocloft}
+
+% Font Configuration
+\setmainfont{Verdana}
+\newfontfamily\verdanabold{Verdana}[BoldFont=Verdana Bold]
+
+% Branding Header Command
+\newcommand{\makebrandingheader}{
+    \begin{center}
+        \begin{spacing}{1.5}
+            \includegraphics[height=1.2cm]{media/logo.png} \hspace{0.3cm} 
+            \verdanabold\fontsize{14}{16}\selectfont \textcolor{MBUPureRed}{\textbf{\mbox{MOHAN BABU UNIVERSITY}}} \\
+            \verdanabold\fontsize{10}{12}\selectfont \textcolor{black}{Sree Sainath Nagar, Tirupati -- 517 102} \\
+            \vspace{-0.2cm}
+            \rule{\linewidth}{1.0pt} \\
+            \vspace{-0.1cm}
+            \rule{\linewidth}{1.0pt}
+        \end{spacing}
+    \end{center}
+    \vspace{0.5cm}
+}
+
+% Branding Colors
+\definecolor{MBUDarkRed}{HTML}{C00000}
+\definecolor{MBUBlue}{HTML}{0000FF}
+\definecolor{MBUDeepBlue}{HTML}{0000CC}
+\definecolor{MBUPureRed}{HTML}{FF0000}
+
+% Heading Styles
+\titleformat{\chapter}[display]
+  {\verdanabold\fontsize{16}{18}\selectfont\bfseries\color{black}}
+  {\chaptertitlename\ \thechapter}{12pt}{\fontsize{16}{18}\selectfont}
+\titlespacing*{\chapter}{0pt}{-20pt}{30pt}
+
+\titleformat{\section}
+  {\verdanabold\fontsize{14}{16}\selectfont\bfseries}
+  {\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\verdanabold\fontsize{14}{16}\selectfont\bfseries\itshape}
+  {\thesubsection}{1em}{}
+
+% Header and Footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\verdanabold\fontsize{10}{12}\selectfont\leftmark}
+\fancyfoot[L]{\verdanabold\fontsize{10}{12}\selectfont Dept. of CSE}
+\fancyfoot[R]{\verdanabold\fontsize{10}{12}\selectfont \thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Paragraph Spacing for document
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0.2in}
+
+% ===== TOC Formatting (tocloft) =====
+% TOC title style
+\renewcommand{\contentsname}{TABLE OF CONTENTS}
+\renewcommand{\cfttoctitlefont}{\hfil\verdanabold\fontsize{14}{16}\selectfont\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfil\par\vspace{0.6em}%
+  {\normalsize\hspace{4em}\textbf{Chapter}\hfill\textbf{Page no}}%
+  \par\vspace{0.2em}\noindent\rule{\linewidth}{0.4pt}\par\vspace{0.2em}}
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{6pt}
+% No dots
+\renewcommand{\cftdot}{}
+% Chapter entries: bold, 'Chapter N  Title'
+\renewcommand{\cftchappresnum}{Chapter }
+\renewcommand{\cftchapaftersnum}{\hspace{0.8em}}
+\newlength{\chapnumwidth}
+\settowidth{\chapnumwidth}{\bfseries Chapter 99\hspace{0.8em}}
+\setlength{\cftchapnumwidth}{\chapnumwidth}
+\setlength{\cftchapindent}{0pt}
+\renewcommand{\cftchapfont}{\verdanabold\bfseries\fontsize{11}{13}\selectfont}
+\renewcommand{\cftchappagefont}{\verdanabold\bfseries\fontsize{11}{13}\selectfont}
+\renewcommand{\cftchapleader}{\hfill}
+\setlength{\cftbeforechapskip}{3pt}
+% Section entries: normal weight, indented
+\setlength{\cftsecindent}{2em}
+\setlength{\cftsecnumwidth}{3em}
+\renewcommand{\cftsecfont}{\fontsize{11}{13}\selectfont}
+\renewcommand{\cftsecpagefont}{\fontsize{11}{13}\selectfont}
+\renewcommand{\cftsecleader}{\hfill}
+\setlength{\cftbeforesecskip}{1pt}
+
+\begin{document}
+
+\begin{spacing}{1.2}
+\input{frontmatter.tex}
+\end{spacing}
+
+% Set reasonable spacing for the document (Setting to 1.5 for thesis standard)
+\setstretch{1.5}
+
+
+\cleardoublepage
+\pagenumbering{roman}
+\setcounter{tocdepth}{1}
+\begin{spacing}{1.0}
+\tableofcontents
+\end{spacing}
+
+\cleardoublepage
+\pagenumbering{arabic}
+
+% ---- Page 1: Abstract ----
+\addcontentsline{toc}{chapter}{Abstract}
+\begin{center}
+    \verdanabold\fontsize{16}{20}\selectfont \textbf{ABSTRACT}
+\end{center}
+\vspace{0.8cm}
+The adoption of Artificial Intelligence (AI) in critical domains has amplified the need for transparency. Traditional ``black box'' models limit trust and compliance. This work presents an Explainable AI (XAI) Decision Support System, an interactive web platform delivering accurate predictions with human-understandable explanations. Integrating SHAP and LIME, it provides global and local interpretability. The system features a modular architecture with a React frontend and Python backend, enabling users to visualize decision reasoning. This solution demonstrates effective XAI deployment to bridge the gap between complex models and user understanding. \par
+\vspace{0.5cm}
+\textbf{Keywords:} Explainable AI (XAI), Machine Learning, Decision Support Systems, SHAP, LIME, Trustworthy AI.
+
+% ---- Page 2: List of Acronyms ----
+\newpage
+\addcontentsline{toc}{chapter}{List of Acronyms}
+\begin{center}
+    \verdanabold\fontsize{16}{20}\selectfont \textbf{LIST OF ACRONYMS}
+\end{center}
+\vspace{0.8cm}
+\begin{spacing}{1.5}
+\begin{description}[leftmargin=1.5in, labelsep=0.5in]
+    \item[AI] Artificial Intelligence
+    \item[XAI] Explainable Artificial Intelligence
+    \item[DSS] Decision Support System
+    \item[SHAP] SHapley Additive Explanations
+    \item[LIME] Local Interpretable Model-agnostic Explanations
+    \item[RF] Random Forest
+    \item[ML] Machine Learning
+    \item[REST] Representational State Transfer
+    \item[API] Application Programming Interface
+    \item[GDPR] General Data Protection Regulation
+    \item[RTM] Requirements Traceability Matrix
+    \item[SUS] System Usability Scale
+    \item[ROC] Receiver Operating Characteristic
+    \item[AUC] Area Under the Curve
+    \item[FLOPs] Floating Point Operations
+    \item[EDA] Exploratory Data Analysis
+    \item[HTML] HyperText Markup Language
+    \item[CSS] Cascading Style Sheets
+    \item[JSON] JavaScript Object Notation
+    \item[DNN] Deep Neural Networks
+    \item[XGBoost] Extreme Gradient Boosting
+    \item[UI] User Interface
+    \item[UX] User Experience
+\end{description}
+\end{spacing}
+
+% ---- Page 3: List of Figures ----
+\newpage
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
+
+% ---- Page 4: List of Tables ----
+\newpage
+\addcontentsline{toc}{chapter}{List of Tables}
+\listoftables
+
+\cleardoublepage
+
+\input{chapters/introduction.tex}
+\input{chapters/literature_survey.tex}
+\input{chapters/analysis_design.tex}
+\input{chapters/implementation.tex}
+\input{chapters/testing.tex}
+\input{chapters/results.tex}
+\input{chapters/conclusion.tex}
+
+\cleardoublepage
+\input{appendix.tex}
+
+\cleardoublepage
+\nocite{*}
+\printbibliography[title={References}, heading=bibintoc]
+
+\end{document}
